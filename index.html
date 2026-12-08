@@ -10,9 +10,9 @@
 <body>
 
 <header>
- <a class="logo" href="#top" aria-label="LALUCELL home"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <a class="logo" href="index.html" aria-label="LALUCELL home"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></a>
  <nav aria-label="Main navigation">
-  <a href="#brand">Brand</a><a href="#ritual">Products</a><a href="#technology">Technology</a><a href="certifications.html">Certifications</a><a href="#partner">Contact</a>
+  <a href="about.html">About</a><a href="index.html#brand">Brand</a><a href="technology.html">Technology</a><a href="products.html">Products</a><a href="certifications.html">Certifications</a><a href="index.html#partner">Contact</a>
  </nav>
  <span class="lang">KO · <b>EN</b> · 中文</span>
 </header>
@@ -50,7 +50,7 @@
 
  <section class="wrap ritual" id="ritual" aria-label="Products">
   <div class="rhead">
-   <div><div class="lbl">14 formulations across 5 lines</div><h2>The LALUCELL ritual.</h2></div>
+   <div><div class="lbl">14 formulations across 5 lines</div><h2>The LALUCELL ritual.</h2><a class="arrow" href="products.html" style="margin-top:8px">All 14 products <span aria-hidden="true">↗</span></a></div>
    <div class="ctrl">
     <button type="button" id="prev" aria-label="Previous product">←</button>
     <button type="button" id="next" aria-label="Next product">→</button>
@@ -66,6 +66,7 @@
    <div class="lbl">Technology &amp; patents</div>
    <h2>Four core technologies, protected by Korean patents.</h2>
    <div class="techs" id="techs"></div>
+   <a class="arrow" href="technology.html" style="margin-top:28px">Explore our technology <span aria-hidden="true">↗</span></a>
   </div>
  </section>
 
@@ -106,9 +107,9 @@
 <footer>
  <div class="wrap">
   <div class="fcols">
-   <div><span class="logo"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Balanced-aging skincare by Biocos Inc.</p></div>
-   <div class="fl"><h4>Explore</h4><a href="#brand">Brand</a><a href="#ritual">Products</a><a href="#technology">Technology</a><a href="certifications.html">Certifications</a></div>
-   <div class="fl"><h4>Contact</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Buyer inquiry</a><a href="https://www.lalucell.net/Global%20Export%20Wireframe.dc.html">Global export</a></div>
+   <div><span class="logo"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Balanced-aging skincare by Biocos Inc.<br>C-756, 135, Misagangbyeonhangang-ro, Hanam-si, Gyeonggi-do, Republic of Korea</p></div>
+   <div class="fl"><h4>Explore</h4><a href="about.html">About</a><a href="technology.html">Technology</a><a href="products.html">Products</a><a href="certifications.html">Certifications</a></div>
+   <div class="fl"><h4>Contact</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Buyer inquiry</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
   </div>
   <div class="copy">© 2026 Biocos Inc. All rights reserved.</div>
  </div>
@@ -118,22 +119,22 @@
 {
  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const slides=[
-  {id:'toner',img:'toner',alt:'LALUCELL Plant Extract First Essence Toner on a glass dish between two stones',step:'The first step',line:'Plant Extract Care',name:'First Essence Toner',head:'A first layer for a calmer barrier.',
+  {id:'toner',detail:'toner',img:'products/first-essence-toner',alt:'LALUCELL Plant Extract First Essence Toner on a glass dish between two stones',step:'The first step',line:'Plant Extract Care',name:'First Essence Toner',head:'A first layer for a calmer barrier.',
    desc:'Applied right after cleansing, this essence toner coats and protects a damaged skin barrier and helps the next steps absorb. Made with 350,000 ppm Galactomyces ferment filtrate and 5% niacinamide, the regulatory maximum.',
    stats:[['−37.0%','Redness'],['−51.2%','Water loss'],['+39.9%','Density']],note:'2-week clinical test, as reported by LALUCELL.',type:'Essence toner',size:'150 mL'},
-  {id:'cream',img:'cream',alt:'LALUCELL Plant Extract Intensive Facial Cream tube beside a beaker and spatula',step:'The final step',line:'Plant Extract Care',name:'Intensive Facial Cream',head:'Balanced-aging care, morning and night.',
+  {id:'cream',detail:'cream',img:'products/intensive-facial-cream',alt:'LALUCELL Plant Extract Intensive Facial Cream tube beside a beaker and spatula',step:'The final step',line:'Plant Extract Care',name:'Intensive Facial Cream',head:'Balanced-aging care, morning and night.',
    desc:"A finishing cream with 68% TRX Advance™, LALUCELL's patented dandelion, barley and grape-leaf complex. It targets the aging signs that come with hormonal change, such as pregnancy and menopause: wrinkles, lost firmness and pigmentation.",
    stats:[['−7 yrs','Skin age'],['−40.3%','Wrinkles'],['+17.0%','Elasticity'],['+77.9%','Hydration']],note:'4-week clinical test (11 items), as reported by LALUCELL.',type:'Facial cream',size:'60 mL'},
-  {id:'serum',img:'line-tailor',alt:'LALUCELL Tailor-made Care serums on a green tray',step:'Targeted care',line:'Tailor-made Care',name:'Vitamin12 Brightening Serum',head:'Brightens skin like a photo filter.',
+  {id:'serum',detail:'vitamin12',img:'products/vitamin12-serum',alt:'LALUCELL Vitamin12 Brightening Serum on a stone beside a glass dish',step:'Targeted care',line:'Tailor-made Care',name:'Vitamin12 Brightening Serum',head:'Brightens skin like a photo filter.',
    desc:'12 vitamins at 100,000 ppm, boosted with 98%-purity glutathione and niacinamide, to work on dullness and pigmentation. Part of a line of targeted serums for pigmentation, redness, volume, firmness and pores.',
    stats:[['−23.3%','Melasma'],['+2.1%','Tone'],['+405%','Hydration']],note:'2-week clinical test, as reported by LALUCELL.',type:'Serum',size:'50 mL'},
-  {id:'sun',img:'line-biome',alt:'LALUCELL Biome Vegan Care products with olive leaves',step:'Daily protection',line:'Biome Vegan Care',name:'Active Sunscreen',head:'Gentle sun care for sensitive skin.',
+  {id:'sun',detail:'sunscreen',img:'products/active-sunscreen',alt:'LALUCELL Active Sunscreen in a woven bag on a sofa',step:'Daily protection',line:'Biome Vegan Care',name:'Active Sunscreen',head:'Gentle sun care for sensitive skin.',
    desc:'A low-irritation mineral sunscreen for the whole family, from children to pregnant women. Non-nano zinc oxide protects without a white cast. Vegan, with no animal-derived ingredients and no animal testing.',
    stats:[['SPF50+','PA++++'],['0.00','Irritation score'],['Non-nano','Zinc oxide']],note:'Test results as reported by LALUCELL.',type:'Mineral sunscreen',size:'50 mL'},
-  {id:'mask',img:'line-mystic',alt:'LALUCELL Mystic Light Care box and tube on white steps',step:'Weekly care',line:'Mystic Light Care',name:'Cica Refreshing 1-Hour Quick Gel Mask',head:'Fully absorbed in just one hour.',
+  {id:'mask',detail:'gel-mask',img:'products/gel-mask',alt:'LALUCELL Cica 1-Hour Gel Mask box on a green dish with leaves',step:'Weekly care',line:'Mystic Light Care',name:'Cica Refreshing 1-Hour Quick Gel Mask',head:'Fully absorbed in just one hour.',
    desc:'A Mesh Pocket® cica hydrogel mask that holds on by the hydrogel alone. Made with patented E.Beam technology: no adhesive, no cross-linkers, no preservatives. A Monde Selection winner.',
    stats:[['+24.2%','Moisture'],['+11.2%','Elasticity'],['+15.4%','Density']],note:'Clinical test, as reported by LALUCELL.',type:'Hydrogel mask',size:'5 × 30 g'},
-  {id:'guasha',img:'line-vysl',alt:'VYSL white ceramic gua sha on a green dish',step:'Body care',line:'VYSL Beauty Device',name:'VYSL All-in-One Gua Sha',head:'Full-body care, from head to toe.',
+  {id:'guasha',detail:'gua-sha',img:'products/gua-sha',alt:'A woman using the VYSL ceramic gua sha on her arm',step:'Body care',line:'VYSL Beauty Device',name:'VYSL All-in-One Gua Sha',head:'Full-body care, from head to toe.',
    desc:'Designed by an aesthetics PhD, with 8 targeted zones and 4 ways to hold it. Made of 100% natural white clay, fired at 1,250°C, for use warm or cold.',
    stats:[['8','Care zones'],['4','Grip methods'],['1,250°C','Fired clay']],note:'Product specification.',type:'Ceramic gua sha',size:'100 g'}
  ];
@@ -147,7 +148,7 @@
     <h3>${esc(s.head)}</h3><p>${esc(s.desc)}</p>
     <div class="stats">${s.stats.map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>
     <div class="small">${esc(s.note)}</div>
-    <a class="arrow" href="#partner" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="products.html#${s.detail}" style="align-self:flex-start">View full details <span aria-hidden="true">↗</span></a>
     <div class="spec"><span>${esc(s.type)}</span><span>${esc(s.size)}</span></div>
    </div></article>`).join('');
  dots.innerHTML=slides.map((s,i)=>`<button type="button" aria-label="Show ${esc(s.name)}"></button>`).join('');
@@ -171,12 +172,12 @@
   const i=slides.findIndex(s=>'#'+s.id===a.getAttribute('href'));if(i<0)return;
   e.preventDefault();document.getElementById('ritual').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});go(i);restart()}));
  const techs=[
-  ['TRX Advance™','10-2737614','Dandelion, barley seed and grape-leaf complex that cares for skin balance disrupted by hormonal change.','Used at 68% in the Intensive Facial Cream'],
-  ['ELASOME®','10-1796822','Elastic liposome delivery that carries actives into a weakened barrier in a nano-anion state.','At least 4× the absorption of standard liposomes'],
-  ['E.Beam','10-2466953','Hydrogel made with electron-beam cross-linking, with no chemical cross-linkers.','Hydration +33% in patch formulas'],
-  ['TARAX III®','10-2534261','Molokhia, dandelion and barley complex for stretch marks, from a national R&D program.','Itching −63% in body care']
+  ['trx-advance','TRX Advance™','10-2737614','Dandelion, barley seed and grape-leaf complex that cares for skin balance disrupted by hormonal change.','Used at 68% in the Intensive Facial Cream'],
+  ['elasome','ELASOME®','10-1796822','Elastic liposome delivery that carries actives into a weakened barrier in a nano-anion state.','At least 4× the absorption of standard liposomes'],
+  ['e-beam','E.Beam','10-2466953','Hydrogel made with electron-beam cross-linking, with no chemical cross-linkers.','Hydration +33% in patch formulas'],
+  ['tarax','TARAX III®','10-2534261','Molokhia, dandelion and barley complex for stretch marks, from a national R&D program.','Itching −63% in body care']
  ];
- document.getElementById('techs').innerHTML=techs.map(([n,p,d,k])=>`<div class="t"><span class="lbl">Patent no. ${esc(p)}</span><h3>${esc(n)}</h3><p>${esc(d)}</p><span class="k">${esc(k)}</span></div>`).join('');
+ document.getElementById('techs').innerHTML=techs.map(([id,n,p,d,k])=>`<a class="t" href="technology.html#${id}"><span class="lbl">Patent no. ${esc(p)}</span><h3>${esc(n)}</h3><p>${esc(d)}</p><span class="k">${esc(k)}</span><span class="more">Learn more ↗</span></a>`).join('');
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px -40px 0px"});
  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 }
