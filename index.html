@@ -52,13 +52,15 @@ nav a:hover{color:var(--green)}
 .story .center{text-align:center;max-width:620px;margin:0 auto;position:relative;z-index:2;padding:0 16px}
 .story h2{font-size:clamp(40px,6vw,76px);letter-spacing:-.055em;margin:18px 0 30px}
 .story p{color:var(--mute);font-size:17px;margin:0 auto 34px;max-width:52ch}
-.pair{display:flex;justify-content:center;gap:28px;flex-wrap:wrap}
+.pair{display:flex;justify-content:center;gap:4px 28px;flex-wrap:wrap;max-width:760px;margin:0 auto}
+.story .center{max-width:780px}
+.story .center>h2,.story .center>p{max-width:620px;margin-inline:auto}
 .float{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(20,50,40,.45)}
 .float img{width:100%;height:100%;object-fit:cover}
 .f1{left:3%;top:10%;width:clamp(150px,17vw,240px);aspect-ratio:3/4;transform:rotate(-4deg)}
 .f2{right:3%;top:7%;width:clamp(150px,17vw,230px);aspect-ratio:3/4;transform:rotate(4deg)}
-.f3{right:6%;bottom:8%;width:clamp(150px,16vw,220px);aspect-ratio:4/5;transform:rotate(-2deg)}
-.f4{left:7%;bottom:6%;width:clamp(140px,15vw,210px);aspect-ratio:4/5;transform:rotate(3deg)}
+.f3{right:6%;bottom:15%;width:clamp(150px,16vw,220px);aspect-ratio:4/5;transform:rotate(-2deg)}
+.f4{left:7%;bottom:15%;width:clamp(140px,15vw,210px);aspect-ratio:4/5;transform:rotate(3deg)}
 .foot{display:flex;justify-content:space-between;margin-top:70px;font-size:12px;color:var(--mute);position:relative;z-index:2}
 
 .ritual{padding-block:clamp(70px,9vw,120px)}
@@ -178,8 +180,11 @@ footer .fl a:hover{color:var(--green)}
    <h2>Nature.<br>Safety.<br>Science.<br>Performance.</h2>
    <p>Aging well is about balance, not resistance. LALUCELL pairs plant-derived ingredients with patented, clinically measured science, so skin stays healthy through pregnancy, postpartum, menopause and every stage in between.</p>
    <div class="pair">
-    <a class="arrow" href="#toner">01 / First Essence Toner <span aria-hidden="true">↗</span></a>
-    <a class="arrow" href="#cream">02 / Intensive Facial Cream <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="#toner">01 / Plant Extract Care <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="#serum">02 / Tailor-made Care <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="#sun">03 / Biome Vegan Care <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="#mask">04 / Mystic Light Care <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="#guasha">05 / VYSL Beauty Device <span aria-hidden="true">↗</span></a>
    </div>
   </div>
   <div class="wrap foot"><span>Your right to beauty, at every stage.</span><span>Scroll to discover ↓</span></div>
@@ -303,6 +308,9 @@ footer .fl a:hover{color:var(--green)}
  sl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1);restart()}if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1);restart()}});
  sl.addEventListener('pointerenter',()=>hold=true);sl.addEventListener('pointerleave',()=>hold=false);
  sl.addEventListener('focusin',()=>hold=true);sl.addEventListener('focusout',()=>hold=false);
+ document.querySelectorAll('.pair a').forEach(a=>a.addEventListener('click',e=>{
+  const i=slides.findIndex(s=>'#'+s.id===a.getAttribute('href'));if(i<0)return;
+  e.preventDefault();document.getElementById('ritual').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});go(i);restart()}));
  const techs=[
   ['TRX Advance™','10-2737614','Dandelion, barley seed and grape-leaf complex that cares for skin balance disrupted by hormonal change.','Used at 68% in the Intensive Facial Cream'],
   ['ELASOME®','10-1796822','Elastic liposome delivery that carries actives into a weakened barrier in a nano-anion state.','At least 4× the absorption of standard liposomes'],
