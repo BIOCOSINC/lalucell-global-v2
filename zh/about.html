@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于我们 · LALUCELL</title>
+<meta name="claude:search" content="The 关于我们 Us page of the LALUCELL English brand site, introducing Biocos Inc. It shows a company overview, a message from the CEO with a portrait, a timeline from 2019 to 2026, manufacturing and R&amp;D facilities and contact details. Sage and forest-green tones matching the homepage.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.facts div{padding:20px 16px 14px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font-size:12px;color:var(--mute);font-weight:400;margin-bottom:4px}
+.facts span{font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-.02em}
+.ceo{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
+.ceo .ph{background:linear-gradient(180deg,#e6e8df,#cfd6c8);border-radius:24px;overflow:hidden;display:flex;justify-content:center;padding-top:24px}
+.ceo .ph img{width:78%;height:auto}
+.ceo blockquote{margin:0}
+.ceo blockquote p{font-size:clamp(17px,1.5vw,19px);margin:0 0 18px;max-width:62ch}
+.ceo cite{font-style:normal;color:var(--mute);font-size:14px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:20px;padding:0 0 30px 26px;position:relative}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.tl .y{font-size:22px;font-weight:600;letter-spacing:-.02em;color:var(--green);white-space:nowrap}
+.tl ul{margin:0;padding-left:18px;color:var(--ink)}
+.tl ul li{display:list-item;padding:0 0 6px;border:0}
+.tl ul li::before{display:none}
+.infra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.infra div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px}
+.infra h3{font-size:20px;letter-spacing:-.02em;margin-bottom:8px}
+.infra p{margin:0;color:var(--mute);font-size:15px}
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.contact b{display:block;font-size:12px;color:var(--mute);font-weight:400;margin-bottom:6px}
+.contact a{color:var(--green)}
+@media(max-width:900px){.ceo{grid-template-columns:minmax(0,1fr)}.ceo .ph{max-width:320px}.infra,.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL 首页"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="主导航">
+  <a href="about.html" aria-current="page">关于我们</a><a href="index.html#brand">品牌</a><a href="technology.html">技术</a><a href="products.html">产品</a><a href="certifications.html">认证</a><a href="index.html#partner">联系我们</a>
+ </nav>
+ <span class="lang" role="group" aria-label="语言"><a href="../about.html" lang="en" hreflang="en">EN</a> · <a href="../ko/about.html" lang="ko" hreflang="ko">KO</a> · <b aria-current="true">中文</b> · <a href="../ru/about.html" lang="ru" hreflang="ru">RU</a></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap">
+   <div class="lbl">关于我们</div>
+   <h1>Biocos 株式会社</h1>
+   <p>LALUCELL 背后的公司：以专利技术、CGMP 认证生产和 17 个出口市场为支撑的平衡抗衰护肤品牌。</p>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="wrap split">
+   <div>
+    <div class="lbl">公司概况</div>
+    <h2>每一款产品，都源于科学与临床数据。</h2>
+    <p class="intro">凭借 20 多年的化妆品研发与营销经验，LALUCELL 的每款产品都建立在科学依据和临床数据之上。</p>
+    <div class="facts">
+     <div><b>成立时间</b><span>2019</span></div>
+     <div><b>总部</b><span>大韩民国</span></div>
+     <div><b>业务领域</b><span>护肤品研发、生产与出口</span></div>
+     <div><b>出口市场</b><span>17 个国家</span></div>
+    </div>
+   </div>
+   <div class="frame"><img src="../img/about/office.webp" alt="Biocos 办公室入口，绿色 LALUCELL 墙面与绿植" width="640" height="427"></div>
+  </div>
+ </section>
+
+ <section class="sec alt">
+  <div class="wrap ceo">
+   <div class="ph"><img src="../img/about/ceo.webp" alt="Biocos 株式会社 CEO" width="329" height="494" loading="lazy"></div>
+   <div>
+    <div class="lbl">CEO 致辞</div>
+    <h2>美丽，从不应被按下暂停键。</h2>
+    <blockquote>
+     <p>您好，我是 Biocos 株式会社的 CEO。</p>
+     <p>在化妆品研发与营销一线工作 20 多年后，我于 2019 年怀着一个简单的信念创立了 LALUCELL：女性不应因为怀孕、产后恢复或更年期而放弃美丽。这一信念推动我们用科学重新诠释自然，最终取得了 4 项核心技术、7 项注册专利，以及连续三年 Monde Selection 特级金奖。</p>
+     <p>超越韩国市场、与全球合作伙伴共同成长，是我们的核心。我们已具备 CGMP 认证生产及美国 FDA、MoCRA、欧盟 CPNP、英国 SCPN 等法规准备，并持续拓展目前已覆盖 17 个国家的出口网络。我们始终期待与下一位全球合作伙伴携手成长。</p>
+     <cite>Biocos 株式会社 CEO</cite>
+    </blockquote>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="wrap">
+   <div class="lbl">发展历程</div>
+   <h2>从首尔初创企业，到畅销 17 国的品牌。</h2>
+   <ol class="tl" style="margin-top:36px">
+    <li><div class="y">2019</div><ul><li>在韩国首尔成立 Biocos 株式会社</li></ul></li>
+    <li><div class="y">2020–2021</div><ul><li>推出 LALUCELL（2021）</li><li>在韩国、美国和中国注册商标</li><li>获韩国政府风险企业认证</li><li>开始出口至中国、美国和新加坡</li><li>完成美国 FDA（VCRP）注册</li></ul></li>
+    <li><div class="y">2022</div><ul><li>入驻乐天百货与新罗免税店</li><li>获得 EVE VEGAN 认证（法国）</li><li>扩大出口至马来西亚</li><li>登陆美国亚马逊</li></ul></li>
+    <li><div class="y">2023</div><ul><li>荣获 Monde Selection 特级金奖及评审团大奖（比利时）</li><li>注册木犀草素亮肤专利（KR 10-1931154）</li><li>与万豪酒店建立联合开发合作</li></ul></li>
+    <li><div class="y">2024</div><ul><li>Monde Selection 特级金奖，连续第二年</li><li>扩大出口至俄罗斯、阿尔巴尼亚和哈萨克斯坦</li><li>登陆 Shopee 马来西亚</li></ul></li>
+    <li><div class="y">2025</div><ul><li>Monde Selection 特级金奖，连续第三年</li><li>完成美国 MoCRA 注册</li><li>完成欧盟 CPNP 及英国 SCPN 注册</li></ul></li>
+    <li><div class="y">2026</div><ul><li>LALUCELL 产品线焕新上市</li><li>入驻现代百货及全国药妆渠道</li></ul></li>
+   </ol>
+  </div>
+ </section>
+
+ <section class="sec alt">
+  <div class="wrap">
+   <div class="lbl">生产与研发</div>
+   <h2>自主研发，自主生产，自主检测。</h2>
+   <p class="intro">CGMP 认证生产与自主研究，支撑 LALUCELL 的专利配方技术。</p>
+   <div class="infra">
+    <div><h3>CGMP 认证设施</h3><p>符合良好生产规范（GMP）的生产线。</p></div>
+    <div><h3>自有研发实验室</h3><p>配方开发与临床测试能力。</p></div>
+    <div><h3>4 项核心技术，7 项专利</h3><p><a href="technology.html" style="color:var(--green)">TRX Advance™ · ELASOME® · E.Beam · TARAX III®</a></p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec">
+  <div class="wrap">
+   <div class="lbl">联系方式</div>
+   <h2>联系我们。</h2>
+   <div class="contact" style="margin-top:30px">
+    <div><b>总部</b>韩国京畿道河南市渼沙江边汉江路 135 号，<br>C 栋 756 室，大韩民国</div>
+    <div><b>电话与邮箱</b>电话 +82-31-8028-0480<br><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a></div>
+    <div><b>网站</b><a href="https://www.lalucell.com">www.lalucell.com</a></div>
+   </div>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">成为我们的合作伙伴</div>
+   <h2>每一刻的平衡，从不停歇的美丽。</h2>
+   <p>欢迎进口、经销及 OEM/ODM 合作咨询。5 大系列 14 款产品的价格和起订量（MOQ）可应要求提供。</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">发送采购咨询</a>
+   <a class="btn ghost" href="products.html">查看产品</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Biocos 株式会社出品的平衡抗衰护肤品<br>韩国京畿道河南市渼沙江边汉江路 135 号 C 栋 756 室</p></div>
+   <div class="fl"><h4>浏览</h4><a href="about.html">关于我们</a><a href="technology.html">技术</a><a href="products.html">产品</a><a href="certifications.html">认证</a></div>
+   <div class="fl"><h4>联系我们</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">采购咨询</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos 株式会社 版权所有。</div>
+ </div>
+</footer>
+
+</body>
+</html>

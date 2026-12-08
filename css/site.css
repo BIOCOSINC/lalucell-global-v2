@@ -165,3 +165,8 @@ dialog button{min-width:44px;min-height:44px;border-radius:50%;border:1px solid 
 @media(max-width:600px){.trio{grid-template-columns:minmax(0,1fr)}}
 nav a[aria-current=page]{color:var(--green);font-weight:600}
 .t{text-decoration:none;color:inherit;transition:border-color .2s}.t:hover{border-color:var(--green)}.t .more{font-size:14px}
+:lang(ko){word-break:keep-all}
+.lang a{color:inherit;text-decoration:none}.lang a:hover{color:var(--green)}
+h1,h2,h3,.pname{text-wrap:balance}p,li{text-wrap:pretty}
+:lang(ru){hyphens:auto;overflow-wrap:break-word}
+nav a{flex-shrink:0}
