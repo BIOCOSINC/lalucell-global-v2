@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запрос для байеров · LALUCELL</title>
+<meta name="claude:search" content="The buyer inquiry page of the LALUCELL English brand site. A partnership form for import, distribution and OEM/ODM inquiries asks for company, country, contact details, product lines of interest, inquiry type, estimated order volume and a message, beside direct contact details.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.inq{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:start}
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 16px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px)}
+.form .full{grid-column:1/-1}
+.form label,.form legend{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.form input[type=text],.form input[type=email],.form input[type=tel],.form select,.form textarea{font:inherit;font-weight:400;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+.form textarea{min-height:140px;resize:vertical}
+.form input:focus-visible,.form select:focus-visible,.form textarea:focus-visible{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+.form fieldset{border:0;padding:0;margin:0}
+.form .checks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.form .checks label,.form .consent{flex-direction:row;align-items:center;gap:8px;font-weight:400}
+.form .checks label{border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.form .checks label:has(input:checked){border-color:var(--green);color:var(--green)}
+.form input[type=checkbox]{width:18px;height:18px;accent-color:var(--green);flex:none}
+.form .req{color:var(--green)}
+.form .hp{position:absolute;left:-9999px}
+.form button{justify-self:start;border:0;cursor:pointer;font:inherit}
+.form .status{font-size:15px;margin:0}
+.form .status.ok{color:var(--green);font-weight:600}
+.form .status.err{color:#b3261e}
+.side{display:grid;gap:14px}
+.side .box{border:1px solid var(--line);border-radius:18px;padding:22px;font-size:15px}
+.side .box b{display:block;font-size:12px;color:var(--mute);font-weight:400;margin-bottom:6px}
+.side a{color:inherit}
+@media(max-width:900px){.inq{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL — главная"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="Главное меню">
+  <a href="about.html">О компании</a><a href="index.html#brand">Бренд</a><a href="technology.html">Технологии</a><a href="products.html">Продукция</a><a href="certifications.html">Сертификаты</a><a href="inquiry.html" aria-current="page">Контакты</a>
+ </nav>
+ <span class="lang" role="group" aria-label="Язык"><a href="../inquiry.html" lang="en" hreflang="en">EN</a> · <a href="../ko/inquiry.html" lang="ko" hreflang="ko">KO</a> · <a href="../zh/inquiry.html" lang="zh" hreflang="zh">中文</a> · <b aria-current="true">RU</b></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap">
+   <div class="lbl">Запрос для байеров</div>
+   <h1>Станьте нашим партнёром.</h1>
+   <p>Запросы на импорт, дистрибуцию и партнёрство OEM/ODM. Мы ответим в течение 2 рабочих дней.</p>
+  </div>
+ </section>
+ <section class="sec">
+  <div class="wrap inq">
+   <form class="form" id="inq" action="https://formspree.io/f/mjgnnodd" method="POST">
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="_subject" value="[LALUCELL] New Global Inquiry">
+    <input type="hidden" name="language" id="inq-lang" value="en">
+    <label><span>Название компании <span class="req" aria-hidden="true">*</span></span><input type="text" name="company" placeholder="Название компании" required autocomplete="organization"></label>
+    <label><span>Страна <span class="req" aria-hidden="true">*</span></span><input type="text" name="country" placeholder="Страна" required autocomplete="country-name"></label>
+    <label><span>Контактное лицо <span class="req" aria-hidden="true">*</span></span><input type="text" name="contactName" placeholder="Имя и фамилия" required autocomplete="name"></label>
+    <label><span>Должность</span><input type="text" name="jobTitle" placeholder="Должность (необязательно)" autocomplete="organization-title"></label>
+    <label><span>E-mail <span class="req" aria-hidden="true">*</span></span><input type="email" name="email" placeholder="you@company.com" required autocomplete="email"></label>
+    <label><span>Телефон</span><input type="tel" name="phone" placeholder="+00 00 0000 0000" autocomplete="tel"></label>
+    <fieldset class="full"><legend>Интересующие линии (можно выбрать несколько)</legend><div class="checks"><label><input type="checkbox" name="products" value="Plant Extract Care">Plant Extract Care</label><label><input type="checkbox" name="products" value="Tailor-made Care">Tailor-made Care</label><label><input type="checkbox" name="products" value="Biome Vegan Care">Biome Vegan Care</label><label><input type="checkbox" name="products" value="Mystic Light Care">Mystic Light Care</label><label><input type="checkbox" name="products" value="VYSL Beauty Device">VYSL Beauty Device</label></div></fieldset>
+    <label><span>Тип запроса <span class="req" aria-hidden="true">*</span></span><select name="inquiryType" required><option value="Import/Distribution">Импорт / дистрибуция</option><option value="OEM/ODM">Партнёрство OEM / ODM</option><option value="OTHER">Другое</option></select></label>
+    <label><span>Ориентировочный объём заказа (MOQ)</span><input type="text" name="moq" placeholder="например, 5 000 шт."></label>
+    <label class="full"><span>Сообщение <span class="req" aria-hidden="true">*</span></span><textarea name="message" placeholder="Расскажите о вашей компании и запросе" required></textarea></label>
+    <label class="consent full"><input type="checkbox" name="privacyConsent" value="agreed" required><span>Я соглашаюсь на сбор и использование моих персональных данных. <span class="req" aria-hidden="true">*</span></span></label>
+    <button class="btn" type="submit">Отправить запрос</button>
+    <p class="status full" id="inq-status" role="status" aria-live="polite"></p>
+   </form>
+   <aside class="side">
+    <div class="box"><b>Прямой контакт</b><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><br><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+    <div class="box"><b>Головной офис</b>Республика Корея, провинция Кёнгидо, г. Ханам, Мисаганбёнханган-ро, 135, C-756</div>
+    <div class="box"><b>Что указать</b>Укажите целевые рынки, каналы продаж и интересующие линии — так мы быстрее подготовим цены и MOQ.</div>
+   </aside>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Уход за кожей для сбалансированного старения от Biocos Inc.<br>Республика Корея, провинция Кёнгидо, г. Ханам, Мисаганбёнханган-ро, 135, C-756</p></div>
+   <div class="fl"><h4>Разделы</h4><a href="about.html">О компании</a><a href="technology.html">Технологии</a><a href="products.html">Продукция</a><a href="certifications.html">Сертификаты</a></div>
+   <div class="fl"><h4>Контакты</h4><a href="inquiry.html">Запрос для байеров</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos Inc. Все права защищены.</div>
+ </div>
+</footer>
+<script>
+{
+ const f=document.getElementById('inq'),st=document.getElementById('inq-status'),btn=f.querySelector('button');
+ document.getElementById('inq-lang').value=document.documentElement.lang;
+ const MSG={sending:'Отправка…',ok:'Спасибо! Ваш запрос отправлен, мы ответим в течение 2 рабочих дней.',err:'Не удалось отправить запрос. Попробуйте ещё раз или напишите на lalucell@biocosinc.com.'};
+ f.addEventListener('submit',async ev=>{
+  ev.preventDefault();
+  btn.disabled=true;st.className='status full';st.textContent=MSG.sending;
+  try{
+   const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+   if(!r.ok)throw new Error(r.status);
+   f.reset();st.classList.add('ok');st.textContent=MSG.ok;
+  }catch(_){st.classList.add('err');st.textContent=MSG.err}
+  finally{btn.disabled=false}
+ });
+}
+</script>
+</body>
+</html>

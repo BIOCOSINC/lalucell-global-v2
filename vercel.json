@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    { "source": "/Buyer(.*)Wireframe(.*)", "destination": "/inquiry.html", "permanent": true },
+    { "source": "/Products(.*)Plant(.*)Wireframe(.*)", "destination": "/products-plant-extract-care.html", "permanent": true },
+    { "source": "/Products(.*)Tailor(.*)Wireframe(.*)", "destination": "/products-tailor-made-care.html", "permanent": true },
+    { "source": "/Products(.*)Biome(.*)Wireframe(.*)", "destination": "/products-biome-vegan-care.html", "permanent": true },
+    { "source": "/Products(.*)Mystic(.*)Wireframe(.*)", "destination": "/products-mystic-light-care.html", "permanent": true },
+    { "source": "/Products(.*)VYSL(.*)Wireframe(.*)", "destination": "/products-vysl-beauty-device.html", "permanent": true },
+    { "source": "/Products(.*)Wireframe(.*)", "destination": "/products.html", "permanent": true },
+    { "source": "/About(.*)Wireframe(.*)", "destination": "/about.html", "permanent": true },
+    { "source": "/Technology(.*)Wireframe(.*)", "destination": "/technology.html", "permanent": true },
+    { "source": "/Certifications(.*)Wireframe(.*)", "destination": "/certifications.html", "permanent": true },
+    { "source": "/(Home|Brand|Global|Mobile)(.*)Wireframe(.*)", "destination": "/", "permanent": true }
+  ]
+}

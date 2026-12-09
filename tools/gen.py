@@ -5,8 +5,8 @@ import re
 from html import escape as e
 
 NAV = [('about.html', 'About'), ('index.html#brand', 'Brand'), ('technology.html', 'Technology'),
-       ('products.html', 'Products'), ('certifications.html', 'Certifications'), ('index.html#partner', 'Contact')]
-INQ = 'https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html'
+       ('products.html', 'Products'), ('certifications.html', 'Certifications'), ('inquiry.html', 'Contact')]
+INQ = 'inquiry.html'
 
 
 def header(cur):
@@ -512,6 +512,8 @@ about_body += finale(('products.html', 'View products'))
 page('about.html', 'About · LALUCELL',
      'The About Us page of the LALUCELL English brand site, introducing Biocos Inc. It shows a company overview, a message from the CEO with a portrait, a timeline from 2019 to 2026, manufacturing and R&D facilities and contact details. Sage and forest-green tones matching the homepage.',
      'about.html', about_style, about_body)
+
+exec(open(__file__.replace('gen.py', 'inquiry_block.py'), encoding='utf-8').read())
 
 # ---------------- sync header + footer on existing pages ----------------
 for fname, cur in (('index.html', None), ('certifications.html', 'certifications.html')):
