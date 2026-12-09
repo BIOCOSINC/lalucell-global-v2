@@ -317,7 +317,7 @@ ov = ''' <section class="phead">
    <p>Full clinical data and formulation detail for every product. Pricing and MOQ are available on request.</p>
   </div>
  </section>
- <section class="sec" style="padding-top:0">
+ <section class="sec">
   <div class="wrap">
    <div class="lgrid">
 '''
