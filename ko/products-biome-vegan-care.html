@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biome Vegan Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL 홈"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="주 메뉴">
+  <a href="about.html">회사 소개</a><a href="index.html#brand">브랜드</a><a href="technology.html">기술</a><a href="products.html" aria-current="page">제품</a><a href="certifications.html">인증</a><a href="index.html#partner">문의</a>
+ </nav>
+ <span class="lang" role="group" aria-label="언어"><a href="../products-biome-vegan-care.html" lang="en" hreflang="en">EN</a> · <b aria-current="true">KO</b> · <a href="../zh/products-biome-vegan-care.html" lang="zh" hreflang="zh">中文</a> · <a href="../ru/products-biome-vegan-care.html" lang="ru" hreflang="ru">RU</a></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/biome-vegan-care.webp" alt="LALUCELL Biome Vegan Care 제품" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">제품</a> / 라인 3/5 · 2개 제품</div>
+    <h1>Biome Vegan Care</h1>
+    <p>클린 뷰티의 기본: 동물성 원료와 동물 실험 없이 만든 비건 포뮬러.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="제품 라인"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html">Tailor-made Care</a><a href="products-biome-vegan-care.html" aria-current="page">Biome Vegan Care</a><a href="products-mystic-light-care.html">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="sunscreen">
+    <div class="vis"><img src="../img/products/active-sunscreen.webp" alt="LALUCELL 액티브 선스크린" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Biome Vegan Care</span><span class="size">50 mL</span></div>
+     <h3>액티브 선스크린</h3>
+     <p class="q">“예민하고 여린 피부를 위한 순한 선케어”</p>
+     <p>아이부터 임산부까지 온 가족이 함께 쓰는 저자극 무기자차 선크림. 논나노 징크옥사이드가 백탁 없이 자외선을 차단합니다.</p>
+     <div class="tags"><span>SPF50+ PA++++</span><span>백탁 없음</span><span>무기자차, 논나노</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>갈락토미세스 여과물</b> — <span>보습</span></li><li><b>Tarax II® (특허)</b> — <span>피부 보호</span></li><li><b>징크옥사이드</b> — <span>무기 자외선 차단 성분</span></li></ul>
+     <div class="h4">시험 결과</div>
+     <div class="stats"><div class="stat"><b>0.00</b><span>자극 지수</span></div><div class="stat"><b>시험 완료</b><span>논나노</span></div><div class="stat"><b>없음</b><span>유해 물질</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>마지막 단계, 외출 30분 전 바르고 2–3시간마다 덧발라 주세요</div><div><b>추천 대상</b>임산부와 민감성 피부를 포함한 온 가족</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="cleansing-bar">
+    <div class="vis"><img src="../img/products/cleansing-bar.webp" alt="LALUCELL 퓨어 클렌징 바" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Biome Vegan Care</span><span class="size">100 g</span></div>
+     <h3>퓨어 클렌징 바</h3>
+     <p class="q">“지치고 예민해진 피부를 위한 순한 클렌저”</p>
+     <p>갈락토미세스 발효 여과물을 담은 풍성한 거품의 클렌징 바. 동물성 원료와 동물 실험 없이 만들었습니다.</p>
+     <div class="tags"><span>저자극</span><span>풍성한 거품</span><span>세안 후 당김 없이 촉촉하게</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>갈락토미세스 여과물</b> — <span>보습</span></li><li><b>병풀, 녹차, 어성초</b> — <span>진정</span></li></ul>
+     <div class="h4">인증</div>
+     <div class="stats"><div class="stat"><b>비건</b><span>동물성 원료 무첨가</span></div><div class="stat"><b>크루얼티 프리</b><span>동물 실험 없음</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>충분히 거품을 내어 부드럽게 마사지한 뒤 미온수로 헹궈 주세요</div><div><b>추천 대상</b>클린 뷰티 소비자, 민감성 피부</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">인체적용시험 및 시험 수치는 LALUCELL 자료 기준입니다. 소비자 가격은 이 사이트에 표시하지 않습니다.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">파트너가 되어 주세요</div>
+   <h2>모든 순간의 균형, 멈추지 않는 아름다움.</h2>
+   <p>수입·유통 및 OEM/ODM 문의를 환영합니다. 5개 라인, 14개 제품의 공급가와 MOQ는 문의 시 안내해 드립니다.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">바이어 문의하기</a>
+   <a class="btn ghost" href="products.html">전체 제품 보기</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">(주)바이오코스의 밸런스 에이징 스킨케어<br>대한민국 경기도 하남시 미사강변한강로 135, C동 756호</p></div>
+   <div class="fl"><h4>둘러보기</h4><a href="about.html">회사 소개</a><a href="technology.html">기술</a><a href="products.html">제품</a><a href="certifications.html">인증</a></div>
+   <div class="fl"><h4>문의</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">바이어 문의</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 (주)바이오코스. All rights reserved.</div>
+ </div>
+</footer>
+
+</body>
+</html>

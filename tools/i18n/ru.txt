@@ -485,3 +485,9 @@
 510	увлажнение
 511	регенерация
 512	успокоение
+
+513	Средства LALUCELL Plant Extract Care
+514	Средства LALUCELL Tailor-made Care
+515	Средства LALUCELL Biome Vegan Care
+516	Средства LALUCELL Mystic Light Care
+517	Средства LALUCELL VYSL Beauty Device

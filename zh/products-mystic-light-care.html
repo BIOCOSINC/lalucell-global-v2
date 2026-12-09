@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystic Light Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL 首页"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="主导航">
+  <a href="about.html">关于我们</a><a href="index.html#brand">品牌</a><a href="technology.html">技术</a><a href="products.html" aria-current="page">产品</a><a href="certifications.html">认证</a><a href="index.html#partner">联系我们</a>
+ </nav>
+ <span class="lang" role="group" aria-label="语言"><a href="../products-mystic-light-care.html" lang="en" hreflang="en">EN</a> · <a href="../ko/products-mystic-light-care.html" lang="ko" hreflang="ko">KO</a> · <b aria-current="true">中文</b> · <a href="../ru/products-mystic-light-care.html" lang="ru" hreflang="ru">RU</a></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/mystic-light-care.webp" alt="LALUCELL Mystic Light Care 系列产品" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">产品</a> / 系列 4/5 · 4 款产品</div>
+    <h1>Mystic Light Care</h1>
+    <p>进阶水凝胶剂型：用于妊娠纹与紧致护理的面膜、身体贴和胸贴。</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="产品系列"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html" aria-current="page">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="gel-mask">
+    <div class="vis"><img src="../img/products/gel-mask.webp" alt="LALUCELL 积雪草清爽 1 小时速效凝胶面膜" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">5 × 30 g</span></div>
+     <h3>积雪草清爽 1 小时速效凝胶面膜</h3>
+     <p class="q">“一小时，活性成分全然吸收”</p>
+     <p>Mesh Pocket® 积雪草水凝胶面膜，仅靠水凝胶本身贴合，不含有害交联剂。采用 E.Beam 技术，短时间内带来强效保湿与舒缓。</p>
+     <div class="tags"><span>一小时吸收</span><span>零有害成分</span><span>Monde Selection 获奖产品</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>积雪草水凝胶</b> — <span>舒缓，保湿</span></li><li><b>E.Beam 工艺</b> — <span>无粘合剂、无交联剂、无防腐剂</span></li></ul>
+     <div class="h4">临床数据与奖项</div>
+     <div class="stats"><div class="stat"><b>+24.2%</b><span>水分</span></div><div class="stat"><b>+11.2%</b><span>弹性</span></div><div class="stat"><b>+15.4%</b><span>密度</span></div></div>
+     <div class="meta"><div><b>使用方法</b>洁面后敷 1 小时，再轻拍吸收精华</div><div><b>适用人群</b>快速强效保湿与舒缓</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="body-cream">
+    <div class="vis"><img src="../img/products/body-cream.webp" alt="LALUCELL Mark Control 身体霜" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">200 mL</span></div>
+     <h3>Mark Control 身体霜</h3>
+     <p class="q">“光滑亮泽的身形曲线：孕期与产后紧致霜”</p>
+     <p>以专利妊娠纹成分 TARAX III® 和乳木果油为基底的身体霜，质地不黏腻，淡化妊娠纹外观。</p>
+     <div class="tags"><span>缓解瘙痒</span><span>零黏腻</span><span>专利成分 TARAX III®</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>TARAX III®（专利 10-2534261）</b> — <span>预防与改善妊娠纹</span></li><li><b>乳木果油</b> — <span>保湿，柔软</span></li></ul>
+     <div class="h4">临床数据</div>
+     <div class="stats"><div class="stat"><b>−63%</b><span>瘙痒</span></div><div class="stat"><b>+2.4%</b><span>肤色</span></div><div class="stat"><b>+32%</b><span>水分</span></div><div class="stat"><b>+13%</b><span>密度</span></div></div>
+     <div class="meta"><div><b>使用方法</b>沐浴后，每日按摩两次</div><div><b>适用人群</b>孕期、产后、体重变化</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="body-patch">
+    <div class="vis"><img src="../img/products/body-patch.webp" alt="LALUCELL Mark Control 身体贴" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">每盒 5 片</span></div>
+     <h3>Mark Control 身体贴</h3>
+     <p class="q">“一贴即可：无胶妊娠纹贴”</p>
+     <p>采用 E.Beam 技术制成的无胶水凝胶贴，针对易长妊娠纹的部位进行集中护理。</p>
+     <div class="tags"><span>无胶</span><span>局部集中护理</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>E.Beam 水凝胶</b> — <span>无粘合剂、无交联剂、无防腐剂</span></li></ul>
+     <div class="h4">临床数据</div>
+     <div class="stats"><div class="stat"><b>−53%</b><span>瘙痒</span></div><div class="stat"><b>+2.6%</b><span>肤色</span></div><div class="stat"><b>+33%</b><span>水分</span></div><div class="stat"><b>+9.4%</b><span>弹性</span></div><div class="stat"><b>+14%</b><span>密度</span></div></div>
+     <div class="meta"><div><b>使用方法</b>贴上后，在建议时间后取下</div><div><b>适用人群</b>局部集中护理</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="chest-patch">
+    <div class="vis"><img src="../img/products/chest-patch.webp" alt="LALUCELL Mark Control 胸贴" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">每盒 10 片</span></div>
+     <h3>Mark Control 胸贴</h3>
+     <p class="q">“哺乳期胸部紧致护理的清凉贴”</p>
+     <p>专为哺乳期胸部紧致护理打造的清凉 E.Beam 水凝胶贴。</p>
+     <div class="tags"><span>清凉感</span><span>哺乳期可用</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>E.Beam 清凉水凝胶</b></li></ul>
+     <div class="h4">临床数据</div>
+     <div class="stats"><div class="stat"><b>−53%</b><span>瘙痒</span></div><div class="stat"><b>+33%</b><span>水分</span></div><div class="stat"><b>+9.4%</b><span>弹性</span></div><div class="stat"><b>+14%</b><span>密度</span></div></div>
+     <div class="meta"><div><b>使用方法</b>贴于胸部，在建议时间后取下</div><div><b>适用人群</b>哺乳期女性</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">临床及测试数据由 LALUCELL 提供。本网站不显示零售价格。</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">成为我们的合作伙伴</div>
+   <h2>每一刻的平衡，从不停歇的美丽。</h2>
+   <p>欢迎进口、经销及 OEM/ODM 合作咨询。5 大系列 14 款产品的价格和起订量（MOQ）可应要求提供。</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">发送采购咨询</a>
+   <a class="btn ghost" href="products.html">查看全部产品</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Biocos 株式会社出品的平衡抗衰护肤品<br>韩国京畿道河南市渼沙江边汉江路 135 号 C 栋 756 室</p></div>
+   <div class="fl"><h4>浏览</h4><a href="about.html">关于我们</a><a href="technology.html">技术</a><a href="products.html">产品</a><a href="certifications.html">认证</a></div>
+   <div class="fl"><h4>联系我们</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">采购咨询</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos 株式会社 版权所有。</div>
+ </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystic Light Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL home"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="Main navigation">
+  <a href="about.html">About</a><a href="index.html#brand">Brand</a><a href="technology.html">Technology</a><a href="products.html" aria-current="page">Products</a><a href="certifications.html">Certifications</a><a href="index.html#partner">Contact</a>
+ </nav>
+ <span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b> · <a href="ko/products-mystic-light-care.html" lang="ko" hreflang="ko">KO</a> · <a href="zh/products-mystic-light-care.html" lang="zh" hreflang="zh">中文</a> · <a href="ru/products-mystic-light-care.html" lang="ru" hreflang="ru">RU</a></span></header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="img/lines/mystic-light-care.webp" alt="LALUCELL Mystic Light Care products" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">Products</a> / Line 4 of 5 · 4 products</div>
+    <h1>Mystic Light Care</h1>
+    <p>Advanced hydrogel formats: mask, body and chest patches for stretch-mark and firmness care.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="Product lines"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html" aria-current="page">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="gel-mask">
+    <div class="vis"><img src="img/products/gel-mask.webp" alt="LALUCELL Cica Refreshing 1-Hour Quick Gel Mask" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">5 × 30 g</span></div>
+     <h3>Cica Refreshing 1-Hour Quick Gel Mask</h3>
+     <p class="q">“Active ingredients fully absorbed in just one hour”</p>
+     <p>A Mesh Pocket® cica hydrogel mask that holds on by the hydrogel alone, with no harmful cross-linking agents. Made with E.Beam technology for strong hydration and soothing in a short time.</p>
+     <div class="tags"><span>One-hour absorption</span><span>Zero harmful ingredients</span><span>Monde Selection winner</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>Cica hydrogel</b> — <span>soothing, hydration</span></li><li><b>E.Beam process</b> — <span>adhesive-free, cross-linker-free, preservative-free</span></li></ul>
+     <div class="h4">Clinical data and award</div>
+     <div class="stats"><div class="stat"><b>+24.2%</b><span>Moisture</span></div><div class="stat"><b>+11.2%</b><span>Elasticity</span></div><div class="stat"><b>+15.4%</b><span>Density</span></div></div>
+     <div class="meta"><div><b>How to use</b>After cleansing, leave on for 1 hour, then pat in the essence</div><div><b>Made for</b>Fast, strong hydration and soothing</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="body-cream">
+    <div class="vis"><img src="img/products/body-cream.webp" alt="LALUCELL Mark Control Body Cream" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">200 mL</span></div>
+     <h3>Mark Control Body Cream</h3>
+     <p class="q">“A smooth, glossy silhouette: firming cream for pregnancy and postpartum”</p>
+     <p>A body cream based on the patented stretch-mark ingredient TARAX III® and shea butter, made to be non-sticky while easing the look of stretch marks.</p>
+     <div class="tags"><span>Itch relief</span><span>Zero stickiness</span><span>Patented TARAX III®</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>TARAX III® (patent 10-2534261)</b> — <span>stretch-mark prevention and improvement</span></li><li><b>Shea butter</b> — <span>hydration, softness</span></li></ul>
+     <div class="h4">Clinical data</div>
+     <div class="stats"><div class="stat"><b>−63%</b><span>Itching</span></div><div class="stat"><b>+2.4%</b><span>Tone</span></div><div class="stat"><b>+32%</b><span>Moisture</span></div><div class="stat"><b>+13%</b><span>Density</span></div></div>
+     <div class="meta"><div><b>How to use</b>After a shower, massage in twice a day</div><div><b>Made for</b>Pregnancy, postpartum, weight change</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="body-patch">
+    <div class="vis"><img src="img/products/body-patch.webp" alt="LALUCELL Mark Control Body Patch" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">5 per box</span></div>
+     <h3>Mark Control Body Patch</h3>
+     <p class="q">“Just apply: an adhesive-free stretch-mark patch”</p>
+     <p>An adhesive-free hydrogel patch made with E.Beam technology, for targeted care on areas prone to stretch marks.</p>
+     <div class="tags"><span>Adhesive-free</span><span>Targeted spot care</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>E.Beam hydrogel</b> — <span>adhesive-free, cross-linker-free, preservative-free</span></li></ul>
+     <div class="h4">Clinical data</div>
+     <div class="stats"><div class="stat"><b>−53%</b><span>Itching</span></div><div class="stat"><b>+2.6%</b><span>Tone</span></div><div class="stat"><b>+33%</b><span>Moisture</span></div><div class="stat"><b>+9.4%</b><span>Elasticity</span></div><div class="stat"><b>+14%</b><span>Density</span></div></div>
+     <div class="meta"><div><b>How to use</b>Apply, then remove after the recommended time</div><div><b>Made for</b>Targeted spot care</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="chest-patch">
+    <div class="vis"><img src="img/products/chest-patch.webp" alt="LALUCELL Mark Control Chest Patch" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">10 per box</span></div>
+     <h3>Mark Control Chest Patch</h3>
+     <p class="q">“A cooling patch for breast-firmness care while breastfeeding”</p>
+     <p>A cooling E.Beam hydrogel patch made for breast-firmness care during breastfeeding.</p>
+     <div class="tags"><span>Cooling feel</span><span>Breastfeeding-safe</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>E.Beam cooling hydrogel</b></li></ul>
+     <div class="h4">Clinical data</div>
+     <div class="stats"><div class="stat"><b>−53%</b><span>Itching</span></div><div class="stat"><b>+33%</b><span>Moisture</span></div><div class="stat"><b>+9.4%</b><span>Elasticity</span></div><div class="stat"><b>+14%</b><span>Density</span></div></div>
+     <div class="meta"><div><b>How to use</b>Apply to the breast area, then remove after the recommended time</div><div><b>Made for</b>Breastfeeding women</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">Clinical and test figures are as reported by LALUCELL. Consumer pricing is not shown on this site.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">Become our partner</div>
+   <h2>Balance at every stage. Beauty without pause.</h2>
+   <p>We welcome import, distribution and OEM/ODM inquiries. Pricing and MOQ are available on request for all 14 formulations across 5 lines.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Send a buyer inquiry</a>
+   <a class="btn ghost" href="products.html">View all products</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Balanced-aging skincare by Biocos Inc.<br>C-756, 135, Misagangbyeonhangang-ro, Hanam-si, Gyeonggi-do, Republic of Korea</p></div>
+   <div class="fl"><h4>Explore</h4><a href="about.html">About</a><a href="technology.html">Technology</a><a href="products.html">Products</a><a href="certifications.html">Certifications</a></div>
+   <div class="fl"><h4>Contact</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Buyer inquiry</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos Inc. All rights reserved.</div>
+ </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biome Vegan Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL — главная"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="Главное меню">
+  <a href="about.html">О компании</a><a href="index.html#brand">Бренд</a><a href="technology.html">Технологии</a><a href="products.html" aria-current="page">Продукция</a><a href="certifications.html">Сертификаты</a><a href="index.html#partner">Контакты</a>
+ </nav>
+ <span class="lang" role="group" aria-label="Язык"><a href="../products-biome-vegan-care.html" lang="en" hreflang="en">EN</a> · <a href="../ko/products-biome-vegan-care.html" lang="ko" hreflang="ko">KO</a> · <a href="../zh/products-biome-vegan-care.html" lang="zh" hreflang="zh">中文</a> · <b aria-current="true">RU</b></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/biome-vegan-care.webp" alt="Средства LALUCELL Biome Vegan Care" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">Продукция</a> / Линия 3 из 5 · 2 средства</div>
+    <h1>Biome Vegan Care</h1>
+    <p>Основа чистой красоты: веганские формулы без ингредиентов животного происхождения и тестов на животных.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="Линии продукции"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html">Tailor-made Care</a><a href="products-biome-vegan-care.html" aria-current="page">Biome Vegan Care</a><a href="products-mystic-light-care.html">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="sunscreen">
+    <div class="vis"><img src="../img/products/active-sunscreen.webp" alt="LALUCELL Active Sunscreen" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Biome Vegan Care</span><span class="size">50 мл</span></div>
+     <h3>Солнцезащитный крем Active Sunscreen</h3>
+     <p class="q">«Мягкая защита от солнца для чувствительной, нежной кожи»</p>
+     <p>Минеральный солнцезащитный крем с низким риском раздражения для всей семьи — от детей до будущих мам. Ненанооксид цинка защищает от УФ-лучей без белых следов.</p>
+     <div class="tags"><span>SPF50+ PA++++</span><span>Без белых следов</span><span>Минеральный, без наночастиц</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>Фильтрат галактомисиса</b> — <span>увлажнение</span></li><li><b>Tarax II® (запатентован)</b> — <span>защита кожи</span></li><li><b>Оксид цинка</b> — <span>минеральный УФ-фильтр</span></li></ul>
+     <div class="h4">Результаты испытаний</div>
+     <div class="stats"><div class="stat"><b>0.00</b><span>Индекс раздражения</span></div><div class="stat"><b>Протестировано</b><span>Без наночастиц</span></div><div class="stat"><b>Нет</b><span>Вредные вещества</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>Завершающий шаг, за 30 минут до выхода на солнце; обновляйте каждые 2–3 часа</div><div><b>Для кого</b>Вся семья, включая будущих мам и чувствительную кожу</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="cleansing-bar">
+    <div class="vis"><img src="../img/products/cleansing-bar.webp" alt="LALUCELL Pure Cleansing Bar" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Biome Vegan Care</span><span class="size">100 g</span></div>
+     <h3>Очищающее мыло Pure Cleansing Bar</h3>
+     <p class="q">«Идеальное очищение для уставшей, раздражённой кожи»</p>
+     <p>Очищающее мыло с обильной пеной на основе фильтрата ферментированного галактомисиса — без ингредиентов животного происхождения и тестов на животных.</p>
+     <div class="tags"><span>Низкий риск раздражения</span><span>Обильная пена</span><span>Без стянутости после умывания</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>Фильтрат галактомисиса</b> — <span>увлажнение</span></li><li><b>Центелла, зелёный чай, хауттюйния</b> — <span>успокоение</span></li></ul>
+     <div class="h4">Сертификация</div>
+     <div class="stats"><div class="stat"><b>Веган</b><span>Без ингредиентов животного происхождения</span></div><div class="stat"><b>Cruelty-free</b><span>Без тестов на животных</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>Вспеньте, помассируйте, смойте тёплой водой</div><div><b>Для кого</b>Ценителям чистой красоты, чувствительной коже</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">Клинические и лабораторные данные предоставлены LALUCELL. Розничные цены на сайте не указаны.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">Станьте нашим партнёром</div>
+   <h2>Баланс на каждом этапе. Красота без пауз.</h2>
+   <p>Мы открыты к сотрудничеству в сфере импорта, дистрибуции и OEM/ODM. Цены и MOQ для всех 14 средств в 5 линиях — по запросу.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Отправить запрос</a>
+   <a class="btn ghost" href="products.html">Вся продукция</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Уход за кожей для сбалансированного старения от Biocos Inc.<br>Республика Корея, провинция Кёнгидо, г. Ханам, Мисаганбёнханган-ро, 135, C-756</p></div>
+   <div class="fl"><h4>Разделы</h4><a href="about.html">О компании</a><a href="technology.html">Технологии</a><a href="products.html">Продукция</a><a href="certifications.html">Сертификаты</a></div>
+   <div class="fl"><h4>Контакты</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Запрос для байеров</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos Inc. Все права защищены.</div>
+ </div>
+</footer>
+
+</body>
+</html>

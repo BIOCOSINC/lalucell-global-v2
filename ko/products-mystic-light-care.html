@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystic Light Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL 홈"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="주 메뉴">
+  <a href="about.html">회사 소개</a><a href="index.html#brand">브랜드</a><a href="technology.html">기술</a><a href="products.html" aria-current="page">제품</a><a href="certifications.html">인증</a><a href="index.html#partner">문의</a>
+ </nav>
+ <span class="lang" role="group" aria-label="언어"><a href="../products-mystic-light-care.html" lang="en" hreflang="en">EN</a> · <b aria-current="true">KO</b> · <a href="../zh/products-mystic-light-care.html" lang="zh" hreflang="zh">中文</a> · <a href="../ru/products-mystic-light-care.html" lang="ru" hreflang="ru">RU</a></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/mystic-light-care.webp" alt="LALUCELL Mystic Light Care 제품" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">제품</a> / 라인 4/5 · 4개 제품</div>
+    <h1>Mystic Light Care</h1>
+    <p>한 단계 진화한 하이드로겔 제형: 튼살과 탄력 케어를 위한 마스크, 바디·가슴 패치.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="제품 라인"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html" aria-current="page">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="gel-mask">
+    <div class="vis"><img src="../img/products/gel-mask.webp" alt="LALUCELL 시카 리프레싱 1시간 퀵 젤 마스크" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">5 × 30 g</span></div>
+     <h3>시카 리프레싱 1시간 퀵 젤 마스크</h3>
+     <p class="q">“단 1시간, 유효 성분을 온전히 흡수”</p>
+     <p>유해 가교제 없이 하이드로겔만으로 밀착되는 메시 포켓® 시카 하이드로겔 마스크. E.Beam 기술로 짧은 시간 안에 강력한 보습과 진정을 선사합니다.</p>
+     <div class="tags"><span>1시간 흡수</span><span>유해 성분 제로</span><span>몽드셀렉션 수상</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>시카 하이드로겔</b> — <span>진정, 보습</span></li><li><b>E.Beam 공정</b> — <span>무접착제, 무가교제, 무방부제</span></li></ul>
+     <div class="h4">인체적용시험 및 수상</div>
+     <div class="stats"><div class="stat"><b>+24.2%</b><span>수분</span></div><div class="stat"><b>+11.2%</b><span>탄력</span></div><div class="stat"><b>+15.4%</b><span>밀도</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>세안 후 1시간 붙인 뒤 떼어 내고, 남은 에센스를 가볍게 두드려 흡수시켜 주세요</div><div><b>추천 대상</b>빠르고 강력한 보습과 진정</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="body-cream">
+    <div class="vis"><img src="../img/products/body-cream.webp" alt="LALUCELL 마크 컨트롤 바디 크림" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">200 mL</span></div>
+     <h3>마크 컨트롤 바디 크림</h3>
+     <p class="q">“매끈하고 윤기 있는 실루엣, 임신·출산 후 탄력 크림”</p>
+     <p>특허 튼살 성분 TARAX III®와 시어버터를 담은 바디 크림. 끈적임 없이 부드럽게 스며들어 튼살 자국을 옅게 가꿔 줍니다.</p>
+     <div class="tags"><span>가려움 완화</span><span>끈적임 제로</span><span>특허 성분 TARAX III®</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>TARAX III® (특허 10-2534261)</b> — <span>튼살 예방 및 개선</span></li><li><b>시어버터</b> — <span>보습, 부드러움</span></li></ul>
+     <div class="h4">인체적용시험</div>
+     <div class="stats"><div class="stat"><b>−63%</b><span>가려움</span></div><div class="stat"><b>+2.4%</b><span>톤</span></div><div class="stat"><b>+32%</b><span>수분</span></div><div class="stat"><b>+13%</b><span>밀도</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>샤워 후 하루 2회 부드럽게 마사지해 주세요</div><div><b>추천 대상</b>임신, 출산 후, 체중 변화</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="body-patch">
+    <div class="vis"><img src="../img/products/body-patch.webp" alt="LALUCELL 마크 컨트롤 바디 패치" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">1박스 5매</span></div>
+     <h3>마크 컨트롤 바디 패치</h3>
+     <p class="q">“붙이기만 하면 끝, 무접착 튼살 패치”</p>
+     <p>E.Beam 기술로 만든 무접착 하이드로겔 패치로, 튼살이 생기기 쉬운 부위를 집중적으로 케어합니다.</p>
+     <div class="tags"><span>무접착</span><span>부분 집중 케어</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>E.Beam 하이드로겔</b> — <span>무접착제, 무가교제, 무방부제</span></li></ul>
+     <div class="h4">인체적용시험</div>
+     <div class="stats"><div class="stat"><b>−53%</b><span>가려움</span></div><div class="stat"><b>+2.6%</b><span>톤</span></div><div class="stat"><b>+33%</b><span>수분</span></div><div class="stat"><b>+9.4%</b><span>탄력</span></div><div class="stat"><b>+14%</b><span>밀도</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>붙인 뒤 권장 시간이 지나면 떼어 주세요</div><div><b>추천 대상</b>부분 집중 케어</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="chest-patch">
+    <div class="vis"><img src="../img/products/chest-patch.webp" alt="LALUCELL 마크 컨트롤 가슴 패치" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Mystic Light Care</span><span class="size">1박스 10매</span></div>
+     <h3>마크 컨트롤 가슴 패치</h3>
+     <p class="q">“수유기 가슴 탄력을 위한 쿨링 패치”</p>
+     <p>수유기 가슴 탄력 케어를 위해 만든 쿨링 E.Beam 하이드로겔 패치.</p>
+     <div class="tags"><span>쿨링감</span><span>수유 중 사용 가능</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>E.Beam 쿨링 하이드로겔</b></li></ul>
+     <div class="h4">인체적용시험</div>
+     <div class="stats"><div class="stat"><b>−53%</b><span>가려움</span></div><div class="stat"><b>+33%</b><span>수분</span></div><div class="stat"><b>+9.4%</b><span>탄력</span></div><div class="stat"><b>+14%</b><span>밀도</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>가슴 부위에 붙인 뒤 권장 시간이 지나면 떼어 주세요</div><div><b>추천 대상</b>수유 중인 여성</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">인체적용시험 및 시험 수치는 LALUCELL 자료 기준입니다. 소비자 가격은 이 사이트에 표시하지 않습니다.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">파트너가 되어 주세요</div>
+   <h2>모든 순간의 균형, 멈추지 않는 아름다움.</h2>
+   <p>수입·유통 및 OEM/ODM 문의를 환영합니다. 5개 라인, 14개 제품의 공급가와 MOQ는 문의 시 안내해 드립니다.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">바이어 문의하기</a>
+   <a class="btn ghost" href="products.html">전체 제품 보기</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">(주)바이오코스의 밸런스 에이징 스킨케어<br>대한민국 경기도 하남시 미사강변한강로 135, C동 756호</p></div>
+   <div class="fl"><h4>둘러보기</h4><a href="about.html">회사 소개</a><a href="technology.html">기술</a><a href="products.html">제품</a><a href="certifications.html">인증</a></div>
+   <div class="fl"><h4>문의</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">바이어 문의</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 (주)바이오코스. All rights reserved.</div>
+ </div>
+</footer>
+
+</body>
+</html>

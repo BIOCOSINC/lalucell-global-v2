@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제품 · LALUCELL</title>
-<meta name="claude:search" content="The products page of the LALUCELL English brand site. It lists all 14 products across five lines, Plant Extract Care, Tailor-made Care, Biome Vegan Care, Mystic Light Care and VYSL Beauty Device, each with a photo, key ingredients, clinical data, how to use and who it is for. A sticky row of line links jumps between lines.">
+<meta name="claude:search" content="The products overview page of the LALUCELL English brand site. Five product-line cards, Plant Extract Care, Tailor-made Care, Biome Vegan Care, Mystic Light Care and VYSL Beauty Device, each with a photo and short description; selecting a line opens its own page listing that line&#x27;s products in detail.">
 <link rel="stylesheet" href="../css/site.css">
 <style>
 .lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -30,6 +30,23 @@ html{scroll-padding-top:160px}
 .h4{font-size:12px;color:var(--mute);margin-top:6px}
 @media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
 @media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
 </style>
 </head>
 <body>
@@ -50,267 +67,47 @@ html{scroll-padding-top:160px}
    <p>모든 제품의 인체적용시험 데이터와 처방 정보를 한눈에 확인하세요. 공급가와 MOQ는 문의 시 안내해 드립니다.</p>
   </div>
  </section>
- <nav class="lnav" aria-label="제품 라인"><div class="wrap"><a href="#plant-extract-care">Plant Extract Care</a><a href="#tailor-made-care">Tailor-made Care</a><a href="#biome-vegan-care">Biome Vegan Care</a><a href="#mystic-light-care">Mystic Light Care</a><a href="#vysl-beauty-device">VYSL Beauty Device</a></div></nav>
- <section class="sec" id="plant-extract-care">
+ <section class="sec" style="padding-top:0">
   <div class="wrap">
-   <div class="lhead"><div><div class="lbl">라인 1/5 · 2개 제품</div><h2 style="margin-bottom:0">Plant Extract Care</h2></div><p>식물 유래 유효 성분과 발효 원료로 완성한 기초 장벽 케어.</p></div>
-   <div class="plist">
-   <article class="pd" id="toner">
-    <div class="vis"><img src="../img/products/first-essence-toner.webp" alt="LALUCELL 퍼스트 에센스 토너" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Plant Extract Care</span><span class="size">150 mL</span></div>
-     <h3>퍼스트 에센스 토너</h3>
-     <p class="q">“손상 피부를 위한 첫 단계, 장벽 코팅 에센스 토너”</p>
-     <p>세안 후 가장 먼저 사용하는 토너로, 손상된 피부 장벽을 촘촘히 감싸 보호하고 다음 단계 제품의 흡수를 돕습니다. 고농도 갈락토미세스 발효 여과물과 고시 최대 함량인 나이아신아마이드 5%를 담았습니다.</p>
-     <div class="tags"><span>장벽 코팅·보호</span><span>붉은기 진정</span><span>수분 손실 감소</span><span>톤 개선</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>갈락토미세스 350,000ppm</b> — <span>피부결 정돈, 보습</span></li><li><b>나이아신아마이드 5%</b> — <span>미백, 톤 개선 (고시 최대 함량)</span></li><li><b>위치하젤</b> — <span>진정</span></li><li><b>히알루론산</b> — <span>보습</span></li></ul>
-     <div class="h4">인체적용시험, 2주</div>
-     <div class="stats"><div class="stat"><b>−37.0%</b><span>붉은기</span></div><div class="stat"><b>−51.2%</b><span>수분 손실 (TEWL)</span></div><div class="stat"><b>+15.7%</b><span>두께</span></div><div class="stat"><b>+39.9%</b><span>밀도</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>1단계, 세안 후</div><div><b>추천 대상</b>손상된 장벽, 민감성·건성 피부</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cream">
-    <div class="vis"><img src="../img/products/intensive-facial-cream.webp" alt="LALUCELL 인텐시브 페이셜 크림" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Plant Extract Care</span><span class="size">60 mL</span></div>
-     <h3>인텐시브 페이셜 크림</h3>
-     <p class="q">“TRX Advance™ 68%를 담은 밸런스 에이징 크림”</p>
-     <p>LALUCELL 특허 복합체 TRX Advance™를 68% 담은 마무리 크림. 콜라겐 합성, 멜라닌 억제, 장벽 강화라는 세 가지 효과로 임신과 갱년기 등 호르몬 변화에 따른 노화 신호를 케어합니다.</p>
-     <div class="tags"><span>주름 개선</span><span>탄력</span><span>수분 밀도</span><span>색소 침착</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>TRX Advance™</b> — <span>민들레·보리·포도잎 복합체</span></li><li><b>판테놀</b> — <span>진정</span></li><li><b>아데노신</b> — <span>주름 개선 기능성 성분</span></li><li><b>토코페롤</b> — <span>항산화</span></li></ul>
-     <div class="h4">인체적용시험, 4주 (11개 항목)</div>
-     <div class="stats"><div class="stat"><b>−7세</b><span>피부 나이</span></div><div class="stat"><b>−40.3%</b><span>주름</span></div><div class="stat"><b>+17.0%</b><span>탄력</span></div><div class="stat"><b>+77.9%</b><span>보습</span></div><div class="stat"><b>−12.6%</b><span>색소 침착</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>마지막 단계, 아침저녁</div><div><b>추천 대상</b>30–50대, 호르몬 변화기</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
+   <div class="lgrid">
+    <a class="lcard" href="products-plant-extract-care.html">
+     <div class="ph"><img src="../img/lines/plant-extract-care.webp" alt="LALUCELL Plant Extract Care 제품" loading="lazy"></div>
+     <span class="no">라인 1/5 · 2개 제품</span>
+     <h3>Plant Extract Care</h3>
+     <p>식물 유래 유효 성분과 발효 원료로 완성한 기초 장벽 케어.</p>
+     <span class="go">제품 보기 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-tailor-made-care.html">
+     <div class="ph"><img src="../img/lines/tailor-made-care.webp" alt="LALUCELL Tailor-made Care 제품" loading="lazy"></div>
+     <span class="no">라인 2/5 · 5개 제품</span>
+     <h3>Tailor-made Care</h3>
+     <p>색소, 붉은기, 볼륨, 탄력, 모공을 위한 타깃 세럼.</p>
+     <span class="go">제품 보기 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-biome-vegan-care.html">
+     <div class="ph"><img src="../img/lines/biome-vegan-care.webp" alt="LALUCELL Biome Vegan Care 제품" loading="lazy"></div>
+     <span class="no">라인 3/5 · 2개 제품</span>
+     <h3>Biome Vegan Care</h3>
+     <p>클린 뷰티의 기본: 동물성 원료와 동물 실험 없이 만든 비건 포뮬러.</p>
+     <span class="go">제품 보기 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-mystic-light-care.html">
+     <div class="ph"><img src="../img/lines/mystic-light-care.webp" alt="LALUCELL Mystic Light Care 제품" loading="lazy"></div>
+     <span class="no">라인 4/5 · 4개 제품</span>
+     <h3>Mystic Light Care</h3>
+     <p>한 단계 진화한 하이드로겔 제형: 튼살과 탄력 케어를 위한 마스크, 바디·가슴 패치.</p>
+     <span class="go">제품 보기 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-vysl-beauty-device.html">
+     <div class="ph"><img src="../img/lines/vysl-beauty-device.webp" alt="LALUCELL VYSL Beauty Device 제품" loading="lazy"></div>
+     <span class="no">라인 5/5 · 1개 제품</span>
+     <h3>VYSL Beauty Device</h3>
+     <p>미용학 전문 지식으로 설계한 뷰티 디바이스.</p>
+     <span class="go">제품 보기 <span aria-hidden="true">↗</span></span>
+    </a>
    </div>
   </div>
  </section>
- <section class="sec alt" id="tailor-made-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">라인 2/5 · 5개 제품</div><h2 style="margin-bottom:0">Tailor-made Care</h2></div><p>색소, 붉은기, 볼륨, 탄력, 모공을 위한 타깃 세럼.</p></div>
-   <div class="plist">
-   <article class="pd" id="vitamin12">
-    <div class="vis"><img src="../img/products/vitamin12-serum.webp" alt="LALUCELL 비타민12 브라이트닝 세럼" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>비타민12 브라이트닝 세럼</h3>
-     <p class="q">“사진 필터를 씌운 듯 맑고 화사한 비타민 세럼”</p>
-     <p>12가지 비타민을 100,000ppm 고농도로 담고 순도 98% 글루타치온을 더해, 칙칙한 피부 톤과 색소 침착을 집중 케어합니다.</p>
-     <div class="tags"><span>기미·색소 침착</span><span>톤 개선</span><span>즉각 보습</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>12가지 비타민 100,000ppm</b> — <span>항산화, 톤</span></li><li><b>나이아신아마이드 50,000ppm</b> — <span>미백</span></li><li><b>글루타치온, 순도 98%</b> — <span>항산화, 톤</span></li></ul>
-     <div class="h4">인체적용시험, 2주</div>
-     <div class="stats"><div class="stat"><b>−23.3%</b><span>기미</span></div><div class="stat"><b>+2.1%</b><span>톤</span></div><div class="stat"><b>+405%</b><span>보습</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>토너 후, 아침저녁</div><div><b>추천 대상</b>칙칙함, 색소 침착, 고르지 않은 톤</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cica">
-    <div class="vis"><img src="../img/products/cica-serum.webp" alt="LALUCELL 시카 리빌딩 세럼" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>시카 리빌딩 세럼</h3>
-     <p class="q">“붉은기, 트러블, 흔적까지 잡아 주는 SOS 세럼”</p>
-     <p>6가지 시카(병풀) 성분을 187,000ppm 고농도로 담아, 트러블로 예민해진 피부의 붉은기와 흔적을 진정시킵니다.</p>
-     <div class="tags"><span>붉은기 진정</span><span>트러블 피부 케어</span><span>트러블 흔적 완화</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>시카 6종, 187,000ppm</b> — <span>진정</span></li><li><b>식물성 뮤신</b> — <span>수분 장벽막</span></li><li><b>나이아신아마이드</b> — <span>톤 개선</span></li></ul>
-     <div class="h4">인체적용시험, 2주</div>
-     <div class="stats"><div class="stat"><b>−13.2%</b><span>붉은기, 평균</span></div><div class="stat"><b>−32.6%</b><span>붉은기, 최고 결과</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>토너 후, 부분 또는 얼굴 전체</div><div><b>추천 대상</b>트러블성, 붉은, 민감한 피부</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="hyaluronic">
-    <div class="vis"><img src="../img/products/hyaluronic-serum.webp" alt="LALUCELL 히알루론산 부스팅 세럼" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>히알루론산 부스팅 세럼</h3>
-     <p class="q">“속부터 차오르는 촉촉한 물광, 볼륨 세럼”</p>
-     <p>초저분자부터 초고분자까지 8가지 히알루론산이 겹겹이 스며들어, 즉각적인 볼륨과 생기 있는 광채를 채워 줍니다.</p>
-     <div class="tags"><span>즉각 볼륨</span><span>광채</span><span>수분 밀도</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>히알루론산 8종</b> — <span>초저분자~초고분자, 다층 보습</span></li><li><b>베타글루칸</b> — <span>수분 장벽막</span></li></ul>
-     <div class="h4">인체적용시험, 2주</div>
-     <div class="stats"><div class="stat"><b>+108%</b><span>수분 밀도</span></div><div class="stat"><b>+48.2%</b><span>즉각 볼륨</span></div><div class="stat"><b>+39.5%</b><span>광채</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>토너 후, 흡수되면 한 번 더 덧발라 주세요</div><div><b>추천 대상</b>건조, 탄력 저하, 볼륨 감소</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="egf">
-    <div class="vis"><img src="../img/products/egf-serum.webp" alt="LALUCELL EGF 리바이탈라이징 세럼" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>EGF 리바이탈라이징 세럼</h3>
-     <p class="q">“리프팅까지 한 번에, 안티에이징 세럼”</p>
-     <p>EGF와 펩타이드, 포도 유래 엑소좀이 만나 안티에이징과 리프팅을 동시에 케어합니다.</p>
-     <div class="tags"><span>주름 개선</span><span>리프팅</span><span>탄력</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>EGF 및 펩타이드</b> — <span>재생, 탄력</span></li><li><b>포도 유래 엑소좀</b> — <span>안티에이징</span></li></ul>
-     <div class="h4">인체적용시험, 4주 (11개 항목)</div>
-     <div class="stats"><div class="stat"><b>−8세</b><span>피부 나이</span></div><div class="stat"><b>−36.3%</b><span>주름</span></div><div class="stat"><b>+15.2%</b><span>탄력</span></div><div class="stat"><b>+3.1%</b><span>리프팅</span></div><div class="stat"><b>+66.7%</b><span>보습</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>토너 후, 아침저녁</div><div><b>추천 대상</b>30대 후반 이상, 안티에이징·리프팅</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="collagen">
-    <div class="vis"><img src="../img/products/collagen-serum.webp" alt="LALUCELL 콜라겐 퍼밍 세럼" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>콜라겐 퍼밍 세럼</h3>
-     <p class="q">“모공까지 촘촘하게, 콜라겐 세럼”</p>
-     <p>500달톤 저분자 콜라겐 복합체와 PDRN(소듐 DNA)이 모공, 탄력, 광채를 함께 케어합니다.</p>
-     <div class="tags"><span>모공 축소</span><span>탄력</span><span>광채</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>콜라겐 복합체, 500Da, 50,000ppm</b> — <span>탄력</span></li><li><b>PDRN 소듐 DNA</b> — <span>재생</span></li></ul>
-     <div class="h4">인체적용시험, 4주</div>
-     <div class="stats"><div class="stat"><b>−30.7%</b><span>모공 수</span></div><div class="stat"><b>−43.4%</b><span>모공 면적</span></div><div class="stat"><b>−44.8%</b><span>모공 부피</span></div><div class="stat"><b>+42.1%</b><span>광채</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>토너 후, 모공 부위에 가볍게 두드려 주세요</div><div><b>추천 대상</b>넓은 모공, 탄력 저하</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec" id="biome-vegan-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">라인 3/5 · 2개 제품</div><h2 style="margin-bottom:0">Biome Vegan Care</h2></div><p>클린 뷰티의 기본: 동물성 원료와 동물 실험 없이 만든 비건 포뮬러.</p></div>
-   <div class="plist">
-   <article class="pd" id="sunscreen">
-    <div class="vis"><img src="../img/products/active-sunscreen.webp" alt="LALUCELL 액티브 선스크린" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Biome Vegan Care</span><span class="size">50 mL</span></div>
-     <h3>액티브 선스크린</h3>
-     <p class="q">“예민하고 여린 피부를 위한 순한 선케어”</p>
-     <p>아이부터 임산부까지 온 가족이 함께 쓰는 저자극 무기자차 선크림. 논나노 징크옥사이드가 백탁 없이 자외선을 차단합니다.</p>
-     <div class="tags"><span>SPF50+ PA++++</span><span>백탁 없음</span><span>무기자차, 논나노</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>갈락토미세스 여과물</b> — <span>보습</span></li><li><b>Tarax II® (특허)</b> — <span>피부 보호</span></li><li><b>징크옥사이드</b> — <span>무기 자외선 차단 성분</span></li></ul>
-     <div class="h4">시험 결과</div>
-     <div class="stats"><div class="stat"><b>0.00</b><span>자극 지수</span></div><div class="stat"><b>시험 완료</b><span>논나노</span></div><div class="stat"><b>없음</b><span>유해 물질</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>마지막 단계, 외출 30분 전 바르고 2–3시간마다 덧발라 주세요</div><div><b>추천 대상</b>임산부와 민감성 피부를 포함한 온 가족</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cleansing-bar">
-    <div class="vis"><img src="../img/products/cleansing-bar.webp" alt="LALUCELL 퓨어 클렌징 바" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Biome Vegan Care</span><span class="size">100 g</span></div>
-     <h3>퓨어 클렌징 바</h3>
-     <p class="q">“지치고 예민해진 피부를 위한 순한 클렌저”</p>
-     <p>갈락토미세스 발효 여과물을 담은 풍성한 거품의 클렌징 바. 동물성 원료와 동물 실험 없이 만들었습니다.</p>
-     <div class="tags"><span>저자극</span><span>풍성한 거품</span><span>세안 후 당김 없이 촉촉하게</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>갈락토미세스 여과물</b> — <span>보습</span></li><li><b>병풀, 녹차, 어성초</b> — <span>진정</span></li></ul>
-     <div class="h4">인증</div>
-     <div class="stats"><div class="stat"><b>비건</b><span>동물성 원료 무첨가</span></div><div class="stat"><b>크루얼티 프리</b><span>동물 실험 없음</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>충분히 거품을 내어 부드럽게 마사지한 뒤 미온수로 헹궈 주세요</div><div><b>추천 대상</b>클린 뷰티 소비자, 민감성 피부</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec alt" id="mystic-light-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">라인 4/5 · 4개 제품</div><h2 style="margin-bottom:0">Mystic Light Care</h2></div><p>한 단계 진화한 하이드로겔 제형: 튼살과 탄력 케어를 위한 마스크, 바디·가슴 패치.</p></div>
-   <div class="plist">
-   <article class="pd" id="gel-mask">
-    <div class="vis"><img src="../img/products/gel-mask.webp" alt="LALUCELL 시카 리프레싱 1시간 퀵 젤 마스크" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">5 × 30 g</span></div>
-     <h3>시카 리프레싱 1시간 퀵 젤 마스크</h3>
-     <p class="q">“단 1시간, 유효 성분을 온전히 흡수”</p>
-     <p>유해 가교제 없이 하이드로겔만으로 밀착되는 메시 포켓® 시카 하이드로겔 마스크. E.Beam 기술로 짧은 시간 안에 강력한 보습과 진정을 선사합니다.</p>
-     <div class="tags"><span>1시간 흡수</span><span>유해 성분 제로</span><span>몽드셀렉션 수상</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>시카 하이드로겔</b> — <span>진정, 보습</span></li><li><b>E.Beam 공정</b> — <span>무접착제, 무가교제, 무방부제</span></li></ul>
-     <div class="h4">인체적용시험 및 수상</div>
-     <div class="stats"><div class="stat"><b>+24.2%</b><span>수분</span></div><div class="stat"><b>+11.2%</b><span>탄력</span></div><div class="stat"><b>+15.4%</b><span>밀도</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>세안 후 1시간 붙인 뒤 떼어 내고, 남은 에센스를 가볍게 두드려 흡수시켜 주세요</div><div><b>추천 대상</b>빠르고 강력한 보습과 진정</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="body-cream">
-    <div class="vis"><img src="../img/products/body-cream.webp" alt="LALUCELL 마크 컨트롤 바디 크림" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">200 mL</span></div>
-     <h3>마크 컨트롤 바디 크림</h3>
-     <p class="q">“매끈하고 윤기 있는 실루엣, 임신·출산 후 탄력 크림”</p>
-     <p>특허 튼살 성분 TARAX III®와 시어버터를 담은 바디 크림. 끈적임 없이 부드럽게 스며들어 튼살 자국을 옅게 가꿔 줍니다.</p>
-     <div class="tags"><span>가려움 완화</span><span>끈적임 제로</span><span>특허 성분 TARAX III®</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>TARAX III® (특허 10-2534261)</b> — <span>튼살 예방 및 개선</span></li><li><b>시어버터</b> — <span>보습, 부드러움</span></li></ul>
-     <div class="h4">인체적용시험</div>
-     <div class="stats"><div class="stat"><b>−63%</b><span>가려움</span></div><div class="stat"><b>+2.4%</b><span>톤</span></div><div class="stat"><b>+32%</b><span>수분</span></div><div class="stat"><b>+13%</b><span>밀도</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>샤워 후 하루 2회 부드럽게 마사지해 주세요</div><div><b>추천 대상</b>임신, 출산 후, 체중 변화</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="body-patch">
-    <div class="vis"><img src="../img/products/body-patch.webp" alt="LALUCELL 마크 컨트롤 바디 패치" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">1박스 5매</span></div>
-     <h3>마크 컨트롤 바디 패치</h3>
-     <p class="q">“붙이기만 하면 끝, 무접착 튼살 패치”</p>
-     <p>E.Beam 기술로 만든 무접착 하이드로겔 패치로, 튼살이 생기기 쉬운 부위를 집중적으로 케어합니다.</p>
-     <div class="tags"><span>무접착</span><span>부분 집중 케어</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>E.Beam 하이드로겔</b> — <span>무접착제, 무가교제, 무방부제</span></li></ul>
-     <div class="h4">인체적용시험</div>
-     <div class="stats"><div class="stat"><b>−53%</b><span>가려움</span></div><div class="stat"><b>+2.6%</b><span>톤</span></div><div class="stat"><b>+33%</b><span>수분</span></div><div class="stat"><b>+9.4%</b><span>탄력</span></div><div class="stat"><b>+14%</b><span>밀도</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>붙인 뒤 권장 시간이 지나면 떼어 주세요</div><div><b>추천 대상</b>부분 집중 케어</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="chest-patch">
-    <div class="vis"><img src="../img/products/chest-patch.webp" alt="LALUCELL 마크 컨트롤 가슴 패치" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">1박스 10매</span></div>
-     <h3>마크 컨트롤 가슴 패치</h3>
-     <p class="q">“수유기 가슴 탄력을 위한 쿨링 패치”</p>
-     <p>수유기 가슴 탄력 케어를 위해 만든 쿨링 E.Beam 하이드로겔 패치.</p>
-     <div class="tags"><span>쿨링감</span><span>수유 중 사용 가능</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>E.Beam 쿨링 하이드로겔</b></li></ul>
-     <div class="h4">인체적용시험</div>
-     <div class="stats"><div class="stat"><b>−53%</b><span>가려움</span></div><div class="stat"><b>+33%</b><span>수분</span></div><div class="stat"><b>+9.4%</b><span>탄력</span></div><div class="stat"><b>+14%</b><span>밀도</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>가슴 부위에 붙인 뒤 권장 시간이 지나면 떼어 주세요</div><div><b>추천 대상</b>수유 중인 여성</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec" id="vysl-beauty-device">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">라인 5/5 · 1개 제품</div><h2 style="margin-bottom:0">VYSL Beauty Device</h2></div><p>미용학 전문 지식으로 설계한 뷰티 디바이스.</p></div>
-   <div class="plist">
-   <article class="pd" id="gua-sha">
-    <div class="vis"><img src="../img/products/gua-sha.webp" alt="LALUCELL VYSL 올인원 괄사" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>VYSL Beauty Device</span><span class="size">1개, 100g</span></div>
-     <h3>VYSL 올인원 괄사</h3>
-     <p class="q">“미용학 박사가 설계한, 자극 없는 괄사”</p>
-     <p>머리부터 발끝까지 전신을 케어하는 8개 타깃 존의 올인원 괄사. 1,250°C에서 구워 낸 100% 천연 강화 백토(세라믹)로 만들어 오래도록 사용할 수 있습니다.</p>
-     <div class="tags"><span>8개 존 전신 케어</span><span>온·냉 겸용</span><span>가벼운 100g</span></div>
-     <div class="h4">주요 성분</div>
-     <ul class="ing"><li><b>100% 천연 강화 백토</b> — <span>1,250°C 소성</span></li><li><b>압력 분산 형태</b> — <span>저자극</span></li><li><b>4가지 그립 방식</b></li></ul>
-     <div class="h4">디자인</div>
-     <div class="stats"><div class="stat"><b>8</b><span>지압 포인트 존</span></div><div class="stat"><b>4</b><span>그립 방식</span></div></div>
-     <div class="meta"><div><b>사용 방법</b>사용 전 전자레인지에 30초 데우거나 냉동실에 30분 차갑게 두었다가 사용하세요</div><div><b>추천 대상</b>셀프 마사지, 림프 케어, 선물용</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="wrap" style="padding-bottom:40px"><p class="small">인체적용시험 및 시험 수치는 LALUCELL 자료 기준입니다. 소비자 가격은 이 사이트에 표시하지 않습니다.</p></section>
  <section class="finale" id="partner">
   <div class="wrap">
    <div class="lbl">파트너가 되어 주세요</div>
@@ -332,6 +129,6 @@ html{scroll-padding-top:160px}
   <div class="copy">© 2026 (주)바이오코스. All rights reserved.</div>
  </div>
 </footer>
-
+<script>{const m={"toner": "products-plant-extract-care.html", "cream": "products-plant-extract-care.html", "vitamin12": "products-tailor-made-care.html", "cica": "products-tailor-made-care.html", "hyaluronic": "products-tailor-made-care.html", "egf": "products-tailor-made-care.html", "collagen": "products-tailor-made-care.html", "sunscreen": "products-biome-vegan-care.html", "cleansing-bar": "products-biome-vegan-care.html", "gel-mask": "products-mystic-light-care.html", "body-cream": "products-mystic-light-care.html", "body-patch": "products-mystic-light-care.html", "chest-patch": "products-mystic-light-care.html", "gua-sha": "products-vysl-beauty-device.html"};const h=location.hash.slice(1);if(m[h])location.replace(m[h]+"#"+h)}</script>
 </body>
 </html>

@@ -29,10 +29,10 @@
  </section>
 
  <section class="story" id="brand">
-  <div class="float f1" aria-hidden="true"><img src="img/line-biome.webp" alt="" loading="lazy"></div>
+  <div class="float f1" aria-hidden="true"><img src="img/lines/biome-vegan-care.webp" alt="" loading="lazy"></div>
   <div class="float f2" aria-hidden="true"><img src="img/store.webp" alt="" loading="lazy"></div>
-  <div class="float f3" aria-hidden="true"><img src="img/line-tailor.webp" alt="" loading="lazy"></div>
-  <div class="float f4" aria-hidden="true"><img src="img/line-mystic.webp" alt="" loading="lazy"></div>
+  <div class="float f3" aria-hidden="true"><img src="img/lines/tailor-made-care.webp" alt="" loading="lazy"></div>
+  <div class="float f4" aria-hidden="true"><img src="img/lines/mystic-light-care.webp" alt="" loading="lazy"></div>
   <div class="center rv">
    <div class="lbl">The LALUCELL philosophy</div>
    <h2>Nature.<br>Safety.<br>Science.<br>Performance.</h2>
@@ -118,22 +118,22 @@
 {
  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const slides=[
-  {id:'toner',detail:'toner',img:'products/first-essence-toner',alt:'LALUCELL Plant Extract First Essence Toner on a glass dish between two stones',step:'The first step',line:'Plant Extract Care',name:'First Essence Toner',head:'A first layer for a calmer barrier.',
+  {id:'toner',detail:'products-plant-extract-care.html#toner',img:'products/first-essence-toner',alt:'LALUCELL Plant Extract First Essence Toner on a glass dish between two stones',step:'The first step',line:'Plant Extract Care',name:'First Essence Toner',head:'A first layer for a calmer barrier.',
    desc:'Applied right after cleansing, this essence toner coats and protects a damaged skin barrier and helps the next steps absorb. Made with 350,000 ppm Galactomyces ferment filtrate and 5% niacinamide, the regulatory maximum.',
    stats:[['−37.0%','Redness'],['−51.2%','Water loss'],['+39.9%','Density']],note:'2-week clinical test, as reported by LALUCELL.',type:'Essence toner',size:'150 mL'},
-  {id:'cream',detail:'cream',img:'products/intensive-facial-cream',alt:'LALUCELL Plant Extract Intensive Facial Cream tube beside a beaker and spatula',step:'The final step',line:'Plant Extract Care',name:'Intensive Facial Cream',head:'Balanced-aging care, morning and night.',
+  {id:'cream',detail:'products-plant-extract-care.html#cream',img:'products/intensive-facial-cream',alt:'LALUCELL Plant Extract Intensive Facial Cream tube beside a beaker and spatula',step:'The final step',line:'Plant Extract Care',name:'Intensive Facial Cream',head:'Balanced-aging care, morning and night.',
    desc:"A finishing cream with 68% TRX Advance™, LALUCELL's patented dandelion, barley and grape-leaf complex. It targets the aging signs that come with hormonal change, such as pregnancy and menopause: wrinkles, lost firmness and pigmentation.",
    stats:[['−7 yrs','Skin age'],['−40.3%','Wrinkles'],['+17.0%','Elasticity'],['+77.9%','Hydration']],note:'4-week clinical test (11 items), as reported by LALUCELL.',type:'Facial cream',size:'60 mL'},
-  {id:'serum',detail:'vitamin12',img:'products/vitamin12-serum',alt:'LALUCELL Vitamin12 Brightening Serum on a stone beside a glass dish',step:'Targeted care',line:'Tailor-made Care',name:'Vitamin12 Brightening Serum',head:'Brightens skin like a photo filter.',
+  {id:'serum',detail:'products-tailor-made-care.html#vitamin12',img:'products/vitamin12-serum',alt:'LALUCELL Vitamin12 Brightening Serum on a stone beside a glass dish',step:'Targeted care',line:'Tailor-made Care',name:'Vitamin12 Brightening Serum',head:'Brightens skin like a photo filter.',
    desc:'12 vitamins at 100,000 ppm, boosted with 98%-purity glutathione and niacinamide, to work on dullness and pigmentation. Part of a line of targeted serums for pigmentation, redness, volume, firmness and pores.',
    stats:[['−23.3%','Melasma'],['+2.1%','Tone'],['+405%','Hydration']],note:'2-week clinical test, as reported by LALUCELL.',type:'Serum',size:'50 mL'},
-  {id:'sun',detail:'sunscreen',img:'products/active-sunscreen',alt:'LALUCELL Active Sunscreen in a woven bag on a sofa',step:'Daily protection',line:'Biome Vegan Care',name:'Active Sunscreen',head:'Gentle sun care for sensitive skin.',
+  {id:'sun',detail:'products-biome-vegan-care.html#sunscreen',img:'products/active-sunscreen',alt:'LALUCELL Active Sunscreen in a woven bag on a sofa',step:'Daily protection',line:'Biome Vegan Care',name:'Active Sunscreen',head:'Gentle sun care for sensitive skin.',
    desc:'A low-irritation mineral sunscreen for the whole family, from children to pregnant women. Non-nano zinc oxide protects without a white cast. Vegan, with no animal-derived ingredients and no animal testing.',
    stats:[['SPF50+','PA++++'],['0.00','Irritation score'],['Non-nano','Zinc oxide']],note:'Test results as reported by LALUCELL.',type:'Mineral sunscreen',size:'50 mL'},
-  {id:'mask',detail:'gel-mask',img:'products/gel-mask',alt:'LALUCELL Cica 1-Hour Gel Mask box on a green dish with leaves',step:'Weekly care',line:'Mystic Light Care',name:'Cica Refreshing 1-Hour Quick Gel Mask',head:'Fully absorbed in just one hour.',
+  {id:'mask',detail:'products-mystic-light-care.html#gel-mask',img:'products/gel-mask',alt:'LALUCELL Cica 1-Hour Gel Mask box on a green dish with leaves',step:'Weekly care',line:'Mystic Light Care',name:'Cica Refreshing 1-Hour Quick Gel Mask',head:'Fully absorbed in just one hour.',
    desc:'A Mesh Pocket® cica hydrogel mask that holds on by the hydrogel alone. Made with patented E.Beam technology: no adhesive, no cross-linkers, no preservatives. A Monde Selection winner.',
    stats:[['+24.2%','Moisture'],['+11.2%','Elasticity'],['+15.4%','Density']],note:'Clinical test, as reported by LALUCELL.',type:'Hydrogel mask',size:'5 × 30 g'},
-  {id:'guasha',detail:'gua-sha',img:'products/gua-sha',alt:'A woman using the VYSL ceramic gua sha on her arm',step:'Body care',line:'VYSL Beauty Device',name:'VYSL All-in-One Gua Sha',head:'Full-body care, from head to toe.',
+  {id:'guasha',detail:'products-vysl-beauty-device.html#gua-sha',img:'products/gua-sha',alt:'A woman using the VYSL ceramic gua sha on her arm',step:'Body care',line:'VYSL Beauty Device',name:'VYSL All-in-One Gua Sha',head:'Full-body care, from head to toe.',
    desc:'Designed by an aesthetics PhD, with 8 targeted zones and 4 ways to hold it. Made of 100% natural white clay, fired at 1,250°C, for use warm or cold.',
    stats:[['8','Care zones'],['4','Grip methods'],['1,250°C','Fired clay']],note:'Product specification.',type:'Ceramic gua sha',size:'100 g'}
  ];
@@ -147,7 +147,7 @@
     <h3>${esc(s.head)}</h3><p>${esc(s.desc)}</p>
     <div class="stats">${s.stats.map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>
     <div class="small">${esc(s.note)}</div>
-    <a class="arrow" href="products.html#${s.detail}" style="align-self:flex-start">View full details <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="${s.detail}" style="align-self:flex-start">View full details <span aria-hidden="true">↗</span></a>
     <div class="spec"><span>${esc(s.type)}</span><span>${esc(s.size)}</span></div>
    </div></article>`).join('');
  dots.innerHTML=slides.map((s,i)=>`<button type="button" aria-label="Show ${esc(s.name)}"></button>`).join('');

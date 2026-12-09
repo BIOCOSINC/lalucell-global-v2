@@ -2,7 +2,7 @@
 import re, sys, json, os
 root = sys.argv[1]
 here = os.path.dirname(os.path.abspath(__file__))
-PAGES = ['index.html', 'about.html', 'technology.html', 'products.html', 'certifications.html']
+PAGES = ['index.html', 'about.html', 'technology.html', 'products.html', 'certifications.html'] + [f'products-{l}.html' for l in ('plant-extract-care', 'tailor-made-care', 'biome-vegan-care', 'mystic-light-care', 'vysl-beauty-device')]
 LANGS = [('en', 'EN'), ('ko', 'KO'), ('zh', '中文'), ('ru', 'RU')]
 LABEL = {'en': 'Language', 'ko': '언어', 'zh': '语言', 'ru': 'Язык'}
 en = json.load(open(f'{here}/en.json', encoding='utf-8'))

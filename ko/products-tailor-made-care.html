@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailor-made Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL 홈"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="주 메뉴">
+  <a href="about.html">회사 소개</a><a href="index.html#brand">브랜드</a><a href="technology.html">기술</a><a href="products.html" aria-current="page">제품</a><a href="certifications.html">인증</a><a href="index.html#partner">문의</a>
+ </nav>
+ <span class="lang" role="group" aria-label="언어"><a href="../products-tailor-made-care.html" lang="en" hreflang="en">EN</a> · <b aria-current="true">KO</b> · <a href="../zh/products-tailor-made-care.html" lang="zh" hreflang="zh">中文</a> · <a href="../ru/products-tailor-made-care.html" lang="ru" hreflang="ru">RU</a></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/tailor-made-care.webp" alt="LALUCELL Tailor-made Care 제품" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">제품</a> / 라인 2/5 · 5개 제품</div>
+    <h1>Tailor-made Care</h1>
+    <p>색소, 붉은기, 볼륨, 탄력, 모공을 위한 타깃 세럼.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="제품 라인"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html" aria-current="page">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="vitamin12">
+    <div class="vis"><img src="../img/products/vitamin12-serum.webp" alt="LALUCELL 비타민12 브라이트닝 세럼" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>비타민12 브라이트닝 세럼</h3>
+     <p class="q">“사진 필터를 씌운 듯 맑고 화사한 비타민 세럼”</p>
+     <p>12가지 비타민을 100,000ppm 고농도로 담고 순도 98% 글루타치온을 더해, 칙칙한 피부 톤과 색소 침착을 집중 케어합니다.</p>
+     <div class="tags"><span>기미·색소 침착</span><span>톤 개선</span><span>즉각 보습</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>12가지 비타민 100,000ppm</b> — <span>항산화, 톤</span></li><li><b>나이아신아마이드 50,000ppm</b> — <span>미백</span></li><li><b>글루타치온, 순도 98%</b> — <span>항산화, 톤</span></li></ul>
+     <div class="h4">인체적용시험, 2주</div>
+     <div class="stats"><div class="stat"><b>−23.3%</b><span>기미</span></div><div class="stat"><b>+2.1%</b><span>톤</span></div><div class="stat"><b>+405%</b><span>보습</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>토너 후, 아침저녁</div><div><b>추천 대상</b>칙칙함, 색소 침착, 고르지 않은 톤</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="cica">
+    <div class="vis"><img src="../img/products/cica-serum.webp" alt="LALUCELL 시카 리빌딩 세럼" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>시카 리빌딩 세럼</h3>
+     <p class="q">“붉은기, 트러블, 흔적까지 잡아 주는 SOS 세럼”</p>
+     <p>6가지 시카(병풀) 성분을 187,000ppm 고농도로 담아, 트러블로 예민해진 피부의 붉은기와 흔적을 진정시킵니다.</p>
+     <div class="tags"><span>붉은기 진정</span><span>트러블 피부 케어</span><span>트러블 흔적 완화</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>시카 6종, 187,000ppm</b> — <span>진정</span></li><li><b>식물성 뮤신</b> — <span>수분 장벽막</span></li><li><b>나이아신아마이드</b> — <span>톤 개선</span></li></ul>
+     <div class="h4">인체적용시험, 2주</div>
+     <div class="stats"><div class="stat"><b>−13.2%</b><span>붉은기, 평균</span></div><div class="stat"><b>−32.6%</b><span>붉은기, 최고 결과</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>토너 후, 부분 또는 얼굴 전체</div><div><b>추천 대상</b>트러블성, 붉은, 민감한 피부</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="hyaluronic">
+    <div class="vis"><img src="../img/products/hyaluronic-serum.webp" alt="LALUCELL 히알루론산 부스팅 세럼" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>히알루론산 부스팅 세럼</h3>
+     <p class="q">“속부터 차오르는 촉촉한 물광, 볼륨 세럼”</p>
+     <p>초저분자부터 초고분자까지 8가지 히알루론산이 겹겹이 스며들어, 즉각적인 볼륨과 생기 있는 광채를 채워 줍니다.</p>
+     <div class="tags"><span>즉각 볼륨</span><span>광채</span><span>수분 밀도</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>히알루론산 8종</b> — <span>초저분자~초고분자, 다층 보습</span></li><li><b>베타글루칸</b> — <span>수분 장벽막</span></li></ul>
+     <div class="h4">인체적용시험, 2주</div>
+     <div class="stats"><div class="stat"><b>+108%</b><span>수분 밀도</span></div><div class="stat"><b>+48.2%</b><span>즉각 볼륨</span></div><div class="stat"><b>+39.5%</b><span>광채</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>토너 후, 흡수되면 한 번 더 덧발라 주세요</div><div><b>추천 대상</b>건조, 탄력 저하, 볼륨 감소</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="egf">
+    <div class="vis"><img src="../img/products/egf-serum.webp" alt="LALUCELL EGF 리바이탈라이징 세럼" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>EGF 리바이탈라이징 세럼</h3>
+     <p class="q">“리프팅까지 한 번에, 안티에이징 세럼”</p>
+     <p>EGF와 펩타이드, 포도 유래 엑소좀이 만나 안티에이징과 리프팅을 동시에 케어합니다.</p>
+     <div class="tags"><span>주름 개선</span><span>리프팅</span><span>탄력</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>EGF 및 펩타이드</b> — <span>재생, 탄력</span></li><li><b>포도 유래 엑소좀</b> — <span>안티에이징</span></li></ul>
+     <div class="h4">인체적용시험, 4주 (11개 항목)</div>
+     <div class="stats"><div class="stat"><b>−8세</b><span>피부 나이</span></div><div class="stat"><b>−36.3%</b><span>주름</span></div><div class="stat"><b>+15.2%</b><span>탄력</span></div><div class="stat"><b>+3.1%</b><span>리프팅</span></div><div class="stat"><b>+66.7%</b><span>보습</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>토너 후, 아침저녁</div><div><b>추천 대상</b>30대 후반 이상, 안티에이징·리프팅</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="collagen">
+    <div class="vis"><img src="../img/products/collagen-serum.webp" alt="LALUCELL 콜라겐 퍼밍 세럼" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>콜라겐 퍼밍 세럼</h3>
+     <p class="q">“모공까지 촘촘하게, 콜라겐 세럼”</p>
+     <p>500달톤 저분자 콜라겐 복합체와 PDRN(소듐 DNA)이 모공, 탄력, 광채를 함께 케어합니다.</p>
+     <div class="tags"><span>모공 축소</span><span>탄력</span><span>광채</span></div>
+     <div class="h4">주요 성분</div>
+     <ul class="ing"><li><b>콜라겐 복합체, 500Da, 50,000ppm</b> — <span>탄력</span></li><li><b>PDRN 소듐 DNA</b> — <span>재생</span></li></ul>
+     <div class="h4">인체적용시험, 4주</div>
+     <div class="stats"><div class="stat"><b>−30.7%</b><span>모공 수</span></div><div class="stat"><b>−43.4%</b><span>모공 면적</span></div><div class="stat"><b>−44.8%</b><span>모공 부피</span></div><div class="stat"><b>+42.1%</b><span>광채</span></div></div>
+     <div class="meta"><div><b>사용 방법</b>토너 후, 모공 부위에 가볍게 두드려 주세요</div><div><b>추천 대상</b>넓은 모공, 탄력 저하</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">공급가 &amp; MOQ 문의 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">인체적용시험 및 시험 수치는 LALUCELL 자료 기준입니다. 소비자 가격은 이 사이트에 표시하지 않습니다.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">파트너가 되어 주세요</div>
+   <h2>모든 순간의 균형, 멈추지 않는 아름다움.</h2>
+   <p>수입·유통 및 OEM/ODM 문의를 환영합니다. 5개 라인, 14개 제품의 공급가와 MOQ는 문의 시 안내해 드립니다.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">바이어 문의하기</a>
+   <a class="btn ghost" href="products.html">전체 제품 보기</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">(주)바이오코스의 밸런스 에이징 스킨케어<br>대한민국 경기도 하남시 미사강변한강로 135, C동 756호</p></div>
+   <div class="fl"><h4>둘러보기</h4><a href="about.html">회사 소개</a><a href="technology.html">기술</a><a href="products.html">제품</a><a href="certifications.html">인증</a></div>
+   <div class="fl"><h4>문의</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">바이어 문의</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 (주)바이오코스. All rights reserved.</div>
+ </div>
+</footer>
+
+</body>
+</html>

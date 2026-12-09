@@ -482,3 +482,9 @@
 510	保湿
 511	再生
 512	舒缓
+
+513	LALUCELL Plant Extract Care 系列产品
+514	LALUCELL Tailor-made Care 系列产品
+515	LALUCELL Biome Vegan Care 系列产品
+516	LALUCELL Mystic Light Care 系列产品
+517	LALUCELL VYSL Beauty Device 系列产品

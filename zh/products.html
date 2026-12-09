@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>产品 · LALUCELL</title>
-<meta name="claude:search" content="The products page of the LALUCELL English brand site. It lists all 14 products across five lines, Plant Extract Care, Tailor-made Care, Biome Vegan Care, Mystic Light Care and VYSL Beauty Device, each with a photo, key ingredients, clinical data, how to use and who it is for. A sticky row of line links jumps between lines.">
+<meta name="claude:search" content="The products overview page of the LALUCELL English brand site. Five product-line cards, Plant Extract Care, Tailor-made Care, Biome Vegan Care, Mystic Light Care and VYSL Beauty Device, each with a photo and short description; selecting a line opens its own page listing that line&#x27;s products in detail.">
 <link rel="stylesheet" href="../css/site.css">
 <style>
 .lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -30,6 +30,23 @@ html{scroll-padding-top:160px}
 .h4{font-size:12px;color:var(--mute);margin-top:6px}
 @media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
 @media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
 </style>
 </head>
 <body>
@@ -50,267 +67,47 @@ html{scroll-padding-top:160px}
    <p>每款产品的完整临床数据与配方详情。价格与起订量可应要求提供。</p>
   </div>
  </section>
- <nav class="lnav" aria-label="产品系列"><div class="wrap"><a href="#plant-extract-care">Plant Extract Care</a><a href="#tailor-made-care">Tailor-made Care</a><a href="#biome-vegan-care">Biome Vegan Care</a><a href="#mystic-light-care">Mystic Light Care</a><a href="#vysl-beauty-device">VYSL Beauty Device</a></div></nav>
- <section class="sec" id="plant-extract-care">
+ <section class="sec" style="padding-top:0">
   <div class="wrap">
-   <div class="lhead"><div><div class="lbl">系列 1/5 · 2 款产品</div><h2 style="margin-bottom:0">Plant Extract Care</h2></div><p>以植物活性成分和发酵原料打造的基础屏障护理配方。</p></div>
-   <div class="plist">
-   <article class="pd" id="toner">
-    <div class="vis"><img src="../img/products/first-essence-toner.webp" alt="LALUCELL 初效精华水" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Plant Extract Care</span><span class="size">150 mL</span></div>
-     <h3>初效精华水</h3>
-     <p class="q">“为受损肌肤打造的第一步屏障修护精华水”</p>
-     <p>作为洁面后的第一步使用，这款精华水可包裹并保护受损的肌肤屏障，帮助后续产品吸收。含高浓度半乳糖酵母样菌发酵产物滤液与法规上限 5% 的烟酰胺。</p>
-     <div class="tags"><span>包裹并保护屏障</span><span>舒缓泛红</span><span>减少水分流失</span><span>改善肤色</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>半乳糖酵母样菌 350,000 ppm</b> — <span>细化肤质，保湿</span></li><li><b>烟酰胺 5%</b> — <span>提亮，改善肤色（法规上限）</span></li><li><b>金缕梅</b> — <span>舒缓</span></li><li><b>透明质酸</b> — <span>保湿</span></li></ul>
-     <div class="h4">临床数据，2 周</div>
-     <div class="stats"><div class="stat"><b>−37.0%</b><span>泛红</span></div><div class="stat"><b>−51.2%</b><span>水分流失（TEWL）</span></div><div class="stat"><b>+15.7%</b><span>厚度</span></div><div class="stat"><b>+39.9%</b><span>密度</span></div></div>
-     <div class="meta"><div><b>使用方法</b>第 1 步，洁面后</div><div><b>适用人群</b>屏障受损、敏感或干性肌肤</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cream">
-    <div class="vis"><img src="../img/products/intensive-facial-cream.webp" alt="LALUCELL 密集面霜" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Plant Extract Care</span><span class="size">60 mL</span></div>
-     <h3>密集面霜</h3>
-     <p class="q">“含 68% TRX Advance™ 的平衡抗衰面霜”</p>
-     <p>含 68% LALUCELL 专利复合物 TRX Advance™ 的收尾面霜。围绕胶原蛋白合成、黑色素抑制和屏障强化三大功效，应对孕期、更年期等激素变化带来的衰老迹象。</p>
-     <div class="tags"><span>改善皱纹</span><span>弹性</span><span>水分密度</span><span>色素沉着</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>TRX Advance™</b> — <span>蒲公英、大麦与葡萄叶复合物</span></li><li><b>泛醇</b> — <span>舒缓</span></li><li><b>腺苷</b> — <span>抗皱功能性成分</span></li><li><b>生育酚</b> — <span>抗氧化</span></li></ul>
-     <div class="h4">临床数据，4 周（11 项）</div>
-     <div class="stats"><div class="stat"><b>−7 岁</b><span>肌肤年龄</span></div><div class="stat"><b>−40.3%</b><span>皱纹</span></div><div class="stat"><b>+17.0%</b><span>弹性</span></div><div class="stat"><b>+77.9%</b><span>保湿</span></div><div class="stat"><b>−12.6%</b><span>色素沉着</span></div></div>
-     <div class="meta"><div><b>使用方法</b>最后一步，早晚使用</div><div><b>适用人群</b>30–50 岁，激素变化期</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
+   <div class="lgrid">
+    <a class="lcard" href="products-plant-extract-care.html">
+     <div class="ph"><img src="../img/lines/plant-extract-care.webp" alt="LALUCELL Plant Extract Care 系列产品" loading="lazy"></div>
+     <span class="no">系列 1/5 · 2 款产品</span>
+     <h3>Plant Extract Care</h3>
+     <p>以植物活性成分和发酵原料打造的基础屏障护理配方。</p>
+     <span class="go">查看产品 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-tailor-made-care.html">
+     <div class="ph"><img src="../img/lines/tailor-made-care.webp" alt="LALUCELL Tailor-made Care 系列产品" loading="lazy"></div>
+     <span class="no">系列 2/5 · 5 款产品</span>
+     <h3>Tailor-made Care</h3>
+     <p>针对色素、泛红、饱满度、紧致与毛孔的靶向精华。</p>
+     <span class="go">查看产品 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-biome-vegan-care.html">
+     <div class="ph"><img src="../img/lines/biome-vegan-care.webp" alt="LALUCELL Biome Vegan Care 系列产品" loading="lazy"></div>
+     <span class="no">系列 3/5 · 2 款产品</span>
+     <h3>Biome Vegan Care</h3>
+     <p>纯净美妆必备：不含动物来源成分、无动物实验的纯素配方。</p>
+     <span class="go">查看产品 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-mystic-light-care.html">
+     <div class="ph"><img src="../img/lines/mystic-light-care.webp" alt="LALUCELL Mystic Light Care 系列产品" loading="lazy"></div>
+     <span class="no">系列 4/5 · 4 款产品</span>
+     <h3>Mystic Light Care</h3>
+     <p>进阶水凝胶剂型：用于妊娠纹与紧致护理的面膜、身体贴和胸贴。</p>
+     <span class="go">查看产品 <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-vysl-beauty-device.html">
+     <div class="ph"><img src="../img/lines/vysl-beauty-device.webp" alt="LALUCELL VYSL Beauty Device 系列产品" loading="lazy"></div>
+     <span class="no">系列 5/5 · 1 款产品</span>
+     <h3>VYSL Beauty Device</h3>
+     <p>以美容学专业打造的工具型护肤。</p>
+     <span class="go">查看产品 <span aria-hidden="true">↗</span></span>
+    </a>
    </div>
   </div>
  </section>
- <section class="sec alt" id="tailor-made-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">系列 2/5 · 5 款产品</div><h2 style="margin-bottom:0">Tailor-made Care</h2></div><p>针对色素、泛红、饱满度、紧致与毛孔的靶向精华。</p></div>
-   <div class="plist">
-   <article class="pd" id="vitamin12">
-    <div class="vis"><img src="../img/products/vitamin12-serum.webp" alt="LALUCELL 维生素12 亮肤精华" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>维生素12 亮肤精华</h3>
-     <p class="q">“如滤镜般透亮肌肤的维生素精华”</p>
-     <p>高达 100,000 ppm 的 12 种维生素，搭配纯度 98% 的谷胱甘肽，集中改善暗沉与色素沉着。</p>
-     <div class="tags"><span>黄褐斑与色素沉着</span><span>改善肤色</span><span>即时保湿</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>12 种维生素 100,000 ppm</b> — <span>抗氧化，肤色</span></li><li><b>烟酰胺 50,000 ppm</b> — <span>提亮</span></li><li><b>谷胱甘肽，纯度 98%</b> — <span>抗氧化，肤色</span></li></ul>
-     <div class="h4">临床数据，2 周</div>
-     <div class="stats"><div class="stat"><b>−23.3%</b><span>黄褐斑</span></div><div class="stat"><b>+2.1%</b><span>肤色</span></div><div class="stat"><b>+405%</b><span>保湿</span></div></div>
-     <div class="meta"><div><b>使用方法</b>爽肤水后，早晚使用</div><div><b>适用人群</b>暗沉、色素沉着、肤色不均</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cica">
-    <div class="vis"><img src="../img/products/cica-serum.webp" alt="LALUCELL 积雪草修护精华" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>积雪草修护精华</h3>
-     <p class="q">“专攻泛红、痘痘与痘印的 SOS 精华”</p>
-     <p>含高达 187,000 ppm 的六种积雪草成分，舒缓问题敏感肌的泛红与痕迹。</p>
-     <div class="tags"><span>舒缓泛红</span><span>问题肌护理</span><span>淡化痘印</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>积雪草 ×6，187,000 ppm</b> — <span>舒缓</span></li><li><b>植物黏蛋白</b> — <span>保湿屏障膜</span></li><li><b>烟酰胺</b> — <span>改善肤色</span></li></ul>
-     <div class="h4">临床数据，2 周</div>
-     <div class="stats"><div class="stat"><b>−13.2%</b><span>泛红，平均值</span></div><div class="stat"><b>−32.6%</b><span>泛红，最佳结果</span></div></div>
-     <div class="meta"><div><b>使用方法</b>爽肤水后，局部或全脸使用</div><div><b>适用人群</b>问题、泛红、敏感肌肤</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="hyaluronic">
-    <div class="vis"><img src="../img/products/hyaluronic-serum.webp" alt="LALUCELL 透明质酸焕活精华" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>透明质酸焕活精华</h3>
-     <p class="q">“由内而外水光充盈的饱满精华”</p>
-     <p>层层叠加从超低到超高分子量的八种透明质酸，带来即时饱满与光泽。</p>
-     <div class="tags"><span>即时饱满</span><span>光泽</span><span>水分密度</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>透明质酸 ×8</b> — <span>超低至超高分子量，多层保湿</span></li><li><b>β-葡聚糖</b> — <span>保湿屏障膜</span></li></ul>
-     <div class="h4">临床数据，2 周</div>
-     <div class="stats"><div class="stat"><b>+108%</b><span>水分密度</span></div><div class="stat"><b>+48.2%</b><span>瞬间饱满</span></div><div class="stat"><b>+39.5%</b><span>光泽</span></div></div>
-     <div class="meta"><div><b>使用方法</b>爽肤水后，吸收后再叠加</div><div><b>适用人群</b>干燥、弹性不足、饱满度流失</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="egf">
-    <div class="vis"><img src="../img/products/egf-serum.webp" alt="LALUCELL EGF 焕活精华" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>EGF 焕活精华</h3>
-     <p class="q">“抗老与提拉，一步到位的精华”</p>
-     <p>结合 EGF、多肽与葡萄来源外泌体，同时实现抗衰与提拉。</p>
-     <div class="tags"><span>改善皱纹</span><span>提拉</span><span>弹性</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>EGF 与多肽</b> — <span>再生，弹性</span></li><li><b>葡萄来源外泌体</b> — <span>抗衰</span></li></ul>
-     <div class="h4">临床数据，4 周（11 项）</div>
-     <div class="stats"><div class="stat"><b>−8 岁</b><span>肌肤年龄</span></div><div class="stat"><b>−36.3%</b><span>皱纹</span></div><div class="stat"><b>+15.2%</b><span>弹性</span></div><div class="stat"><b>+3.1%</b><span>提拉</span></div><div class="stat"><b>+66.7%</b><span>保湿</span></div></div>
-     <div class="meta"><div><b>使用方法</b>爽肤水后，早晚使用</div><div><b>适用人群</b>30 岁后半及以上，抗衰与提拉</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="collagen">
-    <div class="vis"><img src="../img/products/collagen-serum.webp" alt="LALUCELL 胶原紧致精华" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>胶原紧致精华</h3>
-     <p class="q">“同步细致毛孔的胶原精华”</p>
-     <p>结合 500 道尔顿低分子胶原复合物与 PDRN 脱氧核糖核酸钠，同时护理毛孔、弹性与光泽。</p>
-     <div class="tags"><span>收缩毛孔</span><span>弹性</span><span>光泽</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>胶原复合物，500 Da，50,000 ppm</b> — <span>弹性</span></li><li><b>PDRN 脱氧核糖核酸钠</b> — <span>再生</span></li></ul>
-     <div class="h4">临床数据，4 周</div>
-     <div class="stats"><div class="stat"><b>−30.7%</b><span>毛孔数量</span></div><div class="stat"><b>−43.4%</b><span>毛孔面积</span></div><div class="stat"><b>−44.8%</b><span>毛孔体积</span></div><div class="stat"><b>+42.1%</b><span>光泽</span></div></div>
-     <div class="meta"><div><b>使用方法</b>爽肤水后，轻拍于毛孔部位</div><div><b>适用人群</b>毛孔粗大、弹性不足</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec" id="biome-vegan-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">系列 3/5 · 2 款产品</div><h2 style="margin-bottom:0">Biome Vegan Care</h2></div><p>纯净美妆必备：不含动物来源成分、无动物实验的纯素配方。</p></div>
-   <div class="plist">
-   <article class="pd" id="sunscreen">
-    <div class="vis"><img src="../img/products/active-sunscreen.webp" alt="LALUCELL 活性防晒霜" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Biome Vegan Care</span><span class="size">50 mL</span></div>
-     <h3>活性防晒霜</h3>
-     <p class="q">“为敏感娇嫩肌肤打造的温和防晒”</p>
-     <p>从儿童到孕妇，全家适用的低刺激物理防晒。非纳米氧化锌抵御紫外线且不泛白。</p>
-     <div class="tags"><span>SPF50+ PA++++</span><span>不泛白</span><span>物理防晒，非纳米</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>半乳糖酵母样菌滤液</b> — <span>保湿</span></li><li><b>Tarax II®（专利）</b> — <span>肌肤防护</span></li><li><b>氧化锌</b> — <span>物理紫外线过滤剂</span></li></ul>
-     <div class="h4">测试结果</div>
-     <div class="stats"><div class="stat"><b>0.00</b><span>刺激指数</span></div><div class="stat"><b>已检测</b><span>非纳米</span></div><div class="stat"><b>无</b><span>有害物质</span></div></div>
-     <div class="meta"><div><b>使用方法</b>最后一步，出门前 30 分钟使用；每 2–3 小时补涂</div><div><b>适用人群</b>全家适用，包括孕期与敏感肌</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cleansing-bar">
-    <div class="vis"><img src="../img/products/cleansing-bar.webp" alt="LALUCELL 纯净洁面皂" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Biome Vegan Care</span><span class="size">100 g</span></div>
-     <h3>纯净洁面皂</h3>
-     <p class="q">“为疲惫敏感肌打造的温和洁面”</p>
-     <p>以半乳糖酵母样菌发酵产物滤液为基底的丰盈泡沫洁面皂，不含动物来源成分，无动物实验。</p>
-     <div class="tags"><span>低刺激</span><span>丰盈泡沫</span><span>洗后不紧绷</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>半乳糖酵母样菌滤液</b> — <span>保湿</span></li><li><b>积雪草、绿茶、鱼腥草</b> — <span>舒缓</span></li></ul>
-     <div class="h4">认证</div>
-     <div class="stats"><div class="stat"><b>纯素</b><span>不含动物来源成分</span></div><div class="stat"><b>零残忍</b><span>无动物实验</span></div></div>
-     <div class="meta"><div><b>使用方法</b>起泡、按摩，用温水冲净</div><div><b>适用人群</b>纯净美妆消费者、敏感肌</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec alt" id="mystic-light-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">系列 4/5 · 4 款产品</div><h2 style="margin-bottom:0">Mystic Light Care</h2></div><p>进阶水凝胶剂型：用于妊娠纹与紧致护理的面膜、身体贴和胸贴。</p></div>
-   <div class="plist">
-   <article class="pd" id="gel-mask">
-    <div class="vis"><img src="../img/products/gel-mask.webp" alt="LALUCELL 积雪草清爽 1 小时速效凝胶面膜" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">5 × 30 g</span></div>
-     <h3>积雪草清爽 1 小时速效凝胶面膜</h3>
-     <p class="q">“一小时，活性成分全然吸收”</p>
-     <p>Mesh Pocket® 积雪草水凝胶面膜，仅靠水凝胶本身贴合，不含有害交联剂。采用 E.Beam 技术，短时间内带来强效保湿与舒缓。</p>
-     <div class="tags"><span>一小时吸收</span><span>零有害成分</span><span>Monde Selection 获奖产品</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>积雪草水凝胶</b> — <span>舒缓，保湿</span></li><li><b>E.Beam 工艺</b> — <span>无粘合剂、无交联剂、无防腐剂</span></li></ul>
-     <div class="h4">临床数据与奖项</div>
-     <div class="stats"><div class="stat"><b>+24.2%</b><span>水分</span></div><div class="stat"><b>+11.2%</b><span>弹性</span></div><div class="stat"><b>+15.4%</b><span>密度</span></div></div>
-     <div class="meta"><div><b>使用方法</b>洁面后敷 1 小时，再轻拍吸收精华</div><div><b>适用人群</b>快速强效保湿与舒缓</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="body-cream">
-    <div class="vis"><img src="../img/products/body-cream.webp" alt="LALUCELL Mark Control 身体霜" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">200 mL</span></div>
-     <h3>Mark Control 身体霜</h3>
-     <p class="q">“光滑亮泽的身形曲线：孕期与产后紧致霜”</p>
-     <p>以专利妊娠纹成分 TARAX III® 和乳木果油为基底的身体霜，质地不黏腻，淡化妊娠纹外观。</p>
-     <div class="tags"><span>缓解瘙痒</span><span>零黏腻</span><span>专利成分 TARAX III®</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>TARAX III®（专利 10-2534261）</b> — <span>预防与改善妊娠纹</span></li><li><b>乳木果油</b> — <span>保湿，柔软</span></li></ul>
-     <div class="h4">临床数据</div>
-     <div class="stats"><div class="stat"><b>−63%</b><span>瘙痒</span></div><div class="stat"><b>+2.4%</b><span>肤色</span></div><div class="stat"><b>+32%</b><span>水分</span></div><div class="stat"><b>+13%</b><span>密度</span></div></div>
-     <div class="meta"><div><b>使用方法</b>沐浴后，每日按摩两次</div><div><b>适用人群</b>孕期、产后、体重变化</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="body-patch">
-    <div class="vis"><img src="../img/products/body-patch.webp" alt="LALUCELL Mark Control 身体贴" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">每盒 5 片</span></div>
-     <h3>Mark Control 身体贴</h3>
-     <p class="q">“一贴即可：无胶妊娠纹贴”</p>
-     <p>采用 E.Beam 技术制成的无胶水凝胶贴，针对易长妊娠纹的部位进行集中护理。</p>
-     <div class="tags"><span>无胶</span><span>局部集中护理</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>E.Beam 水凝胶</b> — <span>无粘合剂、无交联剂、无防腐剂</span></li></ul>
-     <div class="h4">临床数据</div>
-     <div class="stats"><div class="stat"><b>−53%</b><span>瘙痒</span></div><div class="stat"><b>+2.6%</b><span>肤色</span></div><div class="stat"><b>+33%</b><span>水分</span></div><div class="stat"><b>+9.4%</b><span>弹性</span></div><div class="stat"><b>+14%</b><span>密度</span></div></div>
-     <div class="meta"><div><b>使用方法</b>贴上后，在建议时间后取下</div><div><b>适用人群</b>局部集中护理</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="chest-patch">
-    <div class="vis"><img src="../img/products/chest-patch.webp" alt="LALUCELL Mark Control 胸贴" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">每盒 10 片</span></div>
-     <h3>Mark Control 胸贴</h3>
-     <p class="q">“哺乳期胸部紧致护理的清凉贴”</p>
-     <p>专为哺乳期胸部紧致护理打造的清凉 E.Beam 水凝胶贴。</p>
-     <div class="tags"><span>清凉感</span><span>哺乳期可用</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>E.Beam 清凉水凝胶</b></li></ul>
-     <div class="h4">临床数据</div>
-     <div class="stats"><div class="stat"><b>−53%</b><span>瘙痒</span></div><div class="stat"><b>+33%</b><span>水分</span></div><div class="stat"><b>+9.4%</b><span>弹性</span></div><div class="stat"><b>+14%</b><span>密度</span></div></div>
-     <div class="meta"><div><b>使用方法</b>贴于胸部，在建议时间后取下</div><div><b>适用人群</b>哺乳期女性</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec" id="vysl-beauty-device">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">系列 5/5 · 1 款产品</div><h2 style="margin-bottom:0">VYSL Beauty Device</h2></div><p>以美容学专业打造的工具型护肤。</p></div>
-   <div class="plist">
-   <article class="pd" id="gua-sha">
-    <div class="vis"><img src="../img/products/gua-sha.webp" alt="LALUCELL VYSL 多合一刮痧板" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>VYSL Beauty Device</span><span class="size">1 件，100 g</span></div>
-     <h3>VYSL 多合一刮痧板</h3>
-     <p class="q">“美容学博士设计，温和无刺激”</p>
-     <p>拥有八个靶向区域的多合一刮痧板，从头到脚全身护理。采用 1,250°C 烧制的 100% 天然强化白陶土（陶瓷），经久耐用。</p>
-     <div class="tags"><span>8 区全身护理</span><span>可温用或冷用</span><span>轻盈 100 g</span></div>
-     <div class="h4">核心成分</div>
-     <ul class="ing"><li><b>100% 天然强化白陶土</b> — <span>1,250°C 烧制</span></li><li><b>分散压力的造型</b> — <span>低刺激</span></li><li><b>四种握法</b></li></ul>
-     <div class="h4">设计</div>
-     <div class="stats"><div class="stat"><b>8</b><span>穴位区域</span></div><div class="stat"><b>4</b><span>握法</span></div></div>
-     <div class="meta"><div><b>使用方法</b>使用前微波炉加热 30 秒或冷冻室冷藏 30 分钟</div><div><b>适用人群</b>自我按摩、淋巴护理、礼品</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="wrap" style="padding-bottom:40px"><p class="small">临床及测试数据由 LALUCELL 提供。本网站不显示零售价格。</p></section>
  <section class="finale" id="partner">
   <div class="wrap">
    <div class="lbl">成为我们的合作伙伴</div>
@@ -332,6 +129,6 @@ html{scroll-padding-top:160px}
   <div class="copy">© 2026 Biocos 株式会社 版权所有。</div>
  </div>
 </footer>
-
+<script>{const m={"toner": "products-plant-extract-care.html", "cream": "products-plant-extract-care.html", "vitamin12": "products-tailor-made-care.html", "cica": "products-tailor-made-care.html", "hyaluronic": "products-tailor-made-care.html", "egf": "products-tailor-made-care.html", "collagen": "products-tailor-made-care.html", "sunscreen": "products-biome-vegan-care.html", "cleansing-bar": "products-biome-vegan-care.html", "gel-mask": "products-mystic-light-care.html", "body-cream": "products-mystic-light-care.html", "body-patch": "products-mystic-light-care.html", "chest-patch": "products-mystic-light-care.html", "gua-sha": "products-vysl-beauty-device.html"};const h=location.hash.slice(1);if(m[h])location.replace(m[h]+"#"+h)}</script>
 </body>
 </html>

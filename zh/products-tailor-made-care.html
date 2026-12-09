@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailor-made Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL 首页"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="主导航">
+  <a href="about.html">关于我们</a><a href="index.html#brand">品牌</a><a href="technology.html">技术</a><a href="products.html" aria-current="page">产品</a><a href="certifications.html">认证</a><a href="index.html#partner">联系我们</a>
+ </nav>
+ <span class="lang" role="group" aria-label="语言"><a href="../products-tailor-made-care.html" lang="en" hreflang="en">EN</a> · <a href="../ko/products-tailor-made-care.html" lang="ko" hreflang="ko">KO</a> · <b aria-current="true">中文</b> · <a href="../ru/products-tailor-made-care.html" lang="ru" hreflang="ru">RU</a></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/tailor-made-care.webp" alt="LALUCELL Tailor-made Care 系列产品" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">产品</a> / 系列 2/5 · 5 款产品</div>
+    <h1>Tailor-made Care</h1>
+    <p>针对色素、泛红、饱满度、紧致与毛孔的靶向精华。</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="产品系列"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html" aria-current="page">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="vitamin12">
+    <div class="vis"><img src="../img/products/vitamin12-serum.webp" alt="LALUCELL 维生素12 亮肤精华" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>维生素12 亮肤精华</h3>
+     <p class="q">“如滤镜般透亮肌肤的维生素精华”</p>
+     <p>高达 100,000 ppm 的 12 种维生素，搭配纯度 98% 的谷胱甘肽，集中改善暗沉与色素沉着。</p>
+     <div class="tags"><span>黄褐斑与色素沉着</span><span>改善肤色</span><span>即时保湿</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>12 种维生素 100,000 ppm</b> — <span>抗氧化，肤色</span></li><li><b>烟酰胺 50,000 ppm</b> — <span>提亮</span></li><li><b>谷胱甘肽，纯度 98%</b> — <span>抗氧化，肤色</span></li></ul>
+     <div class="h4">临床数据，2 周</div>
+     <div class="stats"><div class="stat"><b>−23.3%</b><span>黄褐斑</span></div><div class="stat"><b>+2.1%</b><span>肤色</span></div><div class="stat"><b>+405%</b><span>保湿</span></div></div>
+     <div class="meta"><div><b>使用方法</b>爽肤水后，早晚使用</div><div><b>适用人群</b>暗沉、色素沉着、肤色不均</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="cica">
+    <div class="vis"><img src="../img/products/cica-serum.webp" alt="LALUCELL 积雪草修护精华" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>积雪草修护精华</h3>
+     <p class="q">“专攻泛红、痘痘与痘印的 SOS 精华”</p>
+     <p>含高达 187,000 ppm 的六种积雪草成分，舒缓问题敏感肌的泛红与痕迹。</p>
+     <div class="tags"><span>舒缓泛红</span><span>问题肌护理</span><span>淡化痘印</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>积雪草 ×6，187,000 ppm</b> — <span>舒缓</span></li><li><b>植物黏蛋白</b> — <span>保湿屏障膜</span></li><li><b>烟酰胺</b> — <span>改善肤色</span></li></ul>
+     <div class="h4">临床数据，2 周</div>
+     <div class="stats"><div class="stat"><b>−13.2%</b><span>泛红，平均值</span></div><div class="stat"><b>−32.6%</b><span>泛红，最佳结果</span></div></div>
+     <div class="meta"><div><b>使用方法</b>爽肤水后，局部或全脸使用</div><div><b>适用人群</b>问题、泛红、敏感肌肤</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="hyaluronic">
+    <div class="vis"><img src="../img/products/hyaluronic-serum.webp" alt="LALUCELL 透明质酸焕活精华" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>透明质酸焕活精华</h3>
+     <p class="q">“由内而外水光充盈的饱满精华”</p>
+     <p>层层叠加从超低到超高分子量的八种透明质酸，带来即时饱满与光泽。</p>
+     <div class="tags"><span>即时饱满</span><span>光泽</span><span>水分密度</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>透明质酸 ×8</b> — <span>超低至超高分子量，多层保湿</span></li><li><b>β-葡聚糖</b> — <span>保湿屏障膜</span></li></ul>
+     <div class="h4">临床数据，2 周</div>
+     <div class="stats"><div class="stat"><b>+108%</b><span>水分密度</span></div><div class="stat"><b>+48.2%</b><span>瞬间饱满</span></div><div class="stat"><b>+39.5%</b><span>光泽</span></div></div>
+     <div class="meta"><div><b>使用方法</b>爽肤水后，吸收后再叠加</div><div><b>适用人群</b>干燥、弹性不足、饱满度流失</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="egf">
+    <div class="vis"><img src="../img/products/egf-serum.webp" alt="LALUCELL EGF 焕活精华" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>EGF 焕活精华</h3>
+     <p class="q">“抗老与提拉，一步到位的精华”</p>
+     <p>结合 EGF、多肽与葡萄来源外泌体，同时实现抗衰与提拉。</p>
+     <div class="tags"><span>改善皱纹</span><span>提拉</span><span>弹性</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>EGF 与多肽</b> — <span>再生，弹性</span></li><li><b>葡萄来源外泌体</b> — <span>抗衰</span></li></ul>
+     <div class="h4">临床数据，4 周（11 项）</div>
+     <div class="stats"><div class="stat"><b>−8 岁</b><span>肌肤年龄</span></div><div class="stat"><b>−36.3%</b><span>皱纹</span></div><div class="stat"><b>+15.2%</b><span>弹性</span></div><div class="stat"><b>+3.1%</b><span>提拉</span></div><div class="stat"><b>+66.7%</b><span>保湿</span></div></div>
+     <div class="meta"><div><b>使用方法</b>爽肤水后，早晚使用</div><div><b>适用人群</b>30 岁后半及以上，抗衰与提拉</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="collagen">
+    <div class="vis"><img src="../img/products/collagen-serum.webp" alt="LALUCELL 胶原紧致精华" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>胶原紧致精华</h3>
+     <p class="q">“同步细致毛孔的胶原精华”</p>
+     <p>结合 500 道尔顿低分子胶原复合物与 PDRN 脱氧核糖核酸钠，同时护理毛孔、弹性与光泽。</p>
+     <div class="tags"><span>收缩毛孔</span><span>弹性</span><span>光泽</span></div>
+     <div class="h4">核心成分</div>
+     <ul class="ing"><li><b>胶原复合物，500 Da，50,000 ppm</b> — <span>弹性</span></li><li><b>PDRN 脱氧核糖核酸钠</b> — <span>再生</span></li></ul>
+     <div class="h4">临床数据，4 周</div>
+     <div class="stats"><div class="stat"><b>−30.7%</b><span>毛孔数量</span></div><div class="stat"><b>−43.4%</b><span>毛孔面积</span></div><div class="stat"><b>−44.8%</b><span>毛孔体积</span></div><div class="stat"><b>+42.1%</b><span>光泽</span></div></div>
+     <div class="meta"><div><b>使用方法</b>爽肤水后，轻拍于毛孔部位</div><div><b>适用人群</b>毛孔粗大、弹性不足</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">咨询价格与起订量 <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">临床及测试数据由 LALUCELL 提供。本网站不显示零售价格。</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">成为我们的合作伙伴</div>
+   <h2>每一刻的平衡，从不停歇的美丽。</h2>
+   <p>欢迎进口、经销及 OEM/ODM 合作咨询。5 大系列 14 款产品的价格和起订量（MOQ）可应要求提供。</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">发送采购咨询</a>
+   <a class="btn ghost" href="products.html">查看全部产品</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Biocos 株式会社出品的平衡抗衰护肤品<br>韩国京畿道河南市渼沙江边汉江路 135 号 C 栋 756 室</p></div>
+   <div class="fl"><h4>浏览</h4><a href="about.html">关于我们</a><a href="technology.html">技术</a><a href="products.html">产品</a><a href="certifications.html">认证</a></div>
+   <div class="fl"><h4>联系我们</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">采购咨询</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos 株式会社 版权所有。</div>
+ </div>
+</footer>
+
+</body>
+</html>

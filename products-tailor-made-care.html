@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailor-made Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL home"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="Main navigation">
+  <a href="about.html">About</a><a href="index.html#brand">Brand</a><a href="technology.html">Technology</a><a href="products.html" aria-current="page">Products</a><a href="certifications.html">Certifications</a><a href="index.html#partner">Contact</a>
+ </nav>
+ <span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b> · <a href="ko/products-tailor-made-care.html" lang="ko" hreflang="ko">KO</a> · <a href="zh/products-tailor-made-care.html" lang="zh" hreflang="zh">中文</a> · <a href="ru/products-tailor-made-care.html" lang="ru" hreflang="ru">RU</a></span></header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="img/lines/tailor-made-care.webp" alt="LALUCELL Tailor-made Care products" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">Products</a> / Line 2 of 5 · 5 products</div>
+    <h1>Tailor-made Care</h1>
+    <p>Targeted serums for pigmentation, redness, volume, firmness and pores.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="Product lines"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html" aria-current="page">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="vitamin12">
+    <div class="vis"><img src="img/products/vitamin12-serum.webp" alt="LALUCELL Vitamin12 Brightening Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>Vitamin12 Brightening Serum</h3>
+     <p class="q">“A vitamin serum that brightens skin like a photo filter”</p>
+     <p>12 vitamins at a high 100,000 ppm, boosted with 98%-purity glutathione, to work intensively on dullness and pigmentation.</p>
+     <div class="tags"><span>Melasma and pigmentation</span><span>Tone improvement</span><span>Immediate hydration</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>12 vitamins 100,000 ppm</b> — <span>antioxidant, tone</span></li><li><b>Niacinamide 50,000 ppm</b> — <span>brightening</span></li><li><b>Glutathione, 98% purity</b> — <span>antioxidant, tone</span></li></ul>
+     <div class="h4">Clinical data, 2 weeks</div>
+     <div class="stats"><div class="stat"><b>−23.3%</b><span>Melasma</span></div><div class="stat"><b>+2.1%</b><span>Tone</span></div><div class="stat"><b>+405%</b><span>Hydration</span></div></div>
+     <div class="meta"><div><b>How to use</b>After toner, morning and night</div><div><b>Made for</b>Dullness, pigmentation, uneven tone</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="cica">
+    <div class="vis"><img src="img/products/cica-serum.webp" alt="LALUCELL Cica Rebuilding Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>Cica Rebuilding Serum</h3>
+     <p class="q">“An SOS serum for redness, troubled skin and blemish marks”</p>
+     <p>A soothing serum with six kinds of cica (Centella asiatica) at a high 187,000 ppm, for redness and marks on troubled, sensitive skin.</p>
+     <div class="tags"><span>Soothes redness</span><span>Troubled-skin care</span><span>Fades blemish marks</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>Cica ×6, 187,000 ppm</b> — <span>soothing</span></li><li><b>Plant mucin</b> — <span>moisture-barrier film</span></li><li><b>Niacinamide</b> — <span>tone improvement</span></li></ul>
+     <div class="h4">Clinical data, 2 weeks</div>
+     <div class="stats"><div class="stat"><b>−13.2%</b><span>Redness, average</span></div><div class="stat"><b>−32.6%</b><span>Redness, best result</span></div></div>
+     <div class="meta"><div><b>How to use</b>After toner, on spots or the whole face</div><div><b>Made for</b>Troubled, red, sensitive skin</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="hyaluronic">
+    <div class="vis"><img src="img/products/hyaluronic-serum.webp" alt="LALUCELL Hyaluronic Acid Boosting Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>Hyaluronic Acid Boosting Serum</h3>
+     <p class="q">“A plumping serum that fills skin with dewy radiance from within”</p>
+     <p>Layers eight types of hyaluronic acid, from ultra-low to ultra-high molecular weight, for immediate volume and radiance.</p>
+     <div class="tags"><span>Immediate volume</span><span>Radiance</span><span>Moisture density</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>Hyaluronic acid ×8</b> — <span>ultra-low to ultra-high molecular weight, multi-layer hydration</span></li><li><b>Beta-glucan</b> — <span>moisture-barrier film</span></li></ul>
+     <div class="h4">Clinical data, 2 weeks</div>
+     <div class="stats"><div class="stat"><b>+108%</b><span>Moisture density</span></div><div class="stat"><b>+48.2%</b><span>Instant volume</span></div><div class="stat"><b>+39.5%</b><span>Radiance</span></div></div>
+     <div class="meta"><div><b>How to use</b>After toner; layer once dry</div><div><b>Made for</b>Dryness, low elasticity, volume loss</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="egf">
+    <div class="vis"><img src="img/products/egf-serum.webp" alt="LALUCELL EGF Revitalizing Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>EGF Revitalizing Serum</h3>
+     <p class="q">“An anti-aging serum that also delivers lifting”</p>
+     <p>Combines EGF, peptides and grape-derived exosomes to work on anti-aging and lifting at once.</p>
+     <div class="tags"><span>Wrinkle improvement</span><span>Lifting</span><span>Elasticity</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>EGF and peptides</b> — <span>regeneration, elasticity</span></li><li><b>Grape-derived exosomes</b> — <span>anti-aging</span></li></ul>
+     <div class="h4">Clinical data, 4 weeks (11 items)</div>
+     <div class="stats"><div class="stat"><b>−8 yrs</b><span>Skin age</span></div><div class="stat"><b>−36.3%</b><span>Wrinkles</span></div><div class="stat"><b>+15.2%</b><span>Elasticity</span></div><div class="stat"><b>+3.1%</b><span>Lifting</span></div><div class="stat"><b>+66.7%</b><span>Hydration</span></div></div>
+     <div class="meta"><div><b>How to use</b>After toner, morning and night</div><div><b>Made for</b>Late 30s and up, anti-aging and lifting</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="collagen">
+    <div class="vis"><img src="img/products/collagen-serum.webp" alt="LALUCELL Collagen Firming Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
+     <h3>Collagen Firming Serum</h3>
+     <p class="q">“A collagen serum that also refines pores”</p>
+     <p>Combines a 500-dalton low-molecular collagen complex with PDRN sodium DNA to care for pores, elasticity and radiance together.</p>
+     <div class="tags"><span>Pore reduction</span><span>Elasticity</span><span>Radiance</span></div>
+     <div class="h4">Key ingredients</div>
+     <ul class="ing"><li><b>Collagen complex, 500 Da, 50,000 ppm</b> — <span>elasticity</span></li><li><b>PDRN sodium DNA</b> — <span>regeneration</span></li></ul>
+     <div class="h4">Clinical data, 4 weeks</div>
+     <div class="stats"><div class="stat"><b>−30.7%</b><span>Pore count</span></div><div class="stat"><b>−43.4%</b><span>Pore area</span></div><div class="stat"><b>−44.8%</b><span>Pore volume</span></div><div class="stat"><b>+42.1%</b><span>Radiance</span></div></div>
+     <div class="meta"><div><b>How to use</b>After toner; dab onto pores</div><div><b>Made for</b>Enlarged pores, low elasticity</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">Clinical and test figures are as reported by LALUCELL. Consumer pricing is not shown on this site.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">Become our partner</div>
+   <h2>Balance at every stage. Beauty without pause.</h2>
+   <p>We welcome import, distribution and OEM/ODM inquiries. Pricing and MOQ are available on request for all 14 formulations across 5 lines.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Send a buyer inquiry</a>
+   <a class="btn ghost" href="products.html">View all products</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Balanced-aging skincare by Biocos Inc.<br>C-756, 135, Misagangbyeonhangang-ro, Hanam-si, Gyeonggi-do, Republic of Korea</p></div>
+   <div class="fl"><h4>Explore</h4><a href="about.html">About</a><a href="technology.html">Technology</a><a href="products.html">Products</a><a href="certifications.html">Certifications</a></div>
+   <div class="fl"><h4>Contact</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Buyer inquiry</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos Inc. All rights reserved.</div>
+ </div>
+</footer>
+
+</body>
+</html>

@@ -30,10 +30,10 @@
  </section>
 
  <section class="story" id="brand">
-  <div class="float f1" aria-hidden="true"><img src="../img/line-biome.webp" alt="" loading="lazy"></div>
+  <div class="float f1" aria-hidden="true"><img src="../img/lines/biome-vegan-care.webp" alt="" loading="lazy"></div>
   <div class="float f2" aria-hidden="true"><img src="../img/store.webp" alt="" loading="lazy"></div>
-  <div class="float f3" aria-hidden="true"><img src="../img/line-tailor.webp" alt="" loading="lazy"></div>
-  <div class="float f4" aria-hidden="true"><img src="../img/line-mystic.webp" alt="" loading="lazy"></div>
+  <div class="float f3" aria-hidden="true"><img src="../img/lines/tailor-made-care.webp" alt="" loading="lazy"></div>
+  <div class="float f4" aria-hidden="true"><img src="../img/lines/mystic-light-care.webp" alt="" loading="lazy"></div>
   <div class="center rv">
    <div class="lbl">LALUCELL 的理念</div>
    <h2>自然。<br>安全。<br>科学。<br>功效。</h2>
@@ -119,22 +119,22 @@
 {
  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const slides=[
-  {id:'toner',detail:'toner',img:'products/first-essence-toner',alt:'两块石头之间玻璃碟上的 LALUCELL 植物萃取初效精华水',step:'第一步',line:'Plant Extract Care',name:'初效精华水',head:'为肌肤屏障筑起安稳的第一层。',
+  {id:'toner',detail:'products-plant-extract-care.html#toner',img:'products/first-essence-toner',alt:'两块石头之间玻璃碟上的 LALUCELL 植物萃取初效精华水',step:'第一步',line:'Plant Extract Care',name:'初效精华水',head:'为肌肤屏障筑起安稳的第一层。',
    desc:'洁面后第一步使用的精华水，细密包裹并修护受损屏障，助力后续护肤品吸收。蕴含 350,000 ppm 半乳糖酵母样菌发酵产物滤液，以及法规上限 5% 的烟酰胺。',
    stats:[['−37.0%','泛红'],['−51.2%','水分流失'],['+39.9%','密度']],note:'2 周临床测试，数据由 LALUCELL 提供。',type:'精华水',size:'150 mL'},
-  {id:'cream',detail:'cream',img:'products/intensive-facial-cream',alt:'烧杯与刮刀旁的 LALUCELL 植物萃取密集面霜',step:'最后一步',line:'Plant Extract Care',name:'密集面霜',head:'早晚焕活，平衡抗衰。',
+  {id:'cream',detail:'products-plant-extract-care.html#cream',img:'products/intensive-facial-cream',alt:'烧杯与刮刀旁的 LALUCELL 植物萃取密集面霜',step:'最后一步',line:'Plant Extract Care',name:'密集面霜',head:'早晚焕活，平衡抗衰。',
    desc:"蕴含 68% TRX Advance™ 的收尾面霜，这是 LALUCELL 独家专利的蒲公英、大麦与葡萄叶复合物。针对孕期、更年期等激素变化引发的初老迹象：细纹、松弛与色沉。",
    stats:[['−7 岁','肌肤年龄'],['−40.3%','皱纹'],['+17.0%','弹性'],['+77.9%','保湿']],note:'4 周临床测试（11 项），数据由 LALUCELL 提供。',type:'面霜',size:'60 mL'},
-  {id:'serum',detail:'vitamin12',img:'products/vitamin12-serum',alt:'石头上、玻璃碟旁的 LALUCELL 维生素12 亮肤精华',step:'靶向护理',line:'Tailor-made Care',name:'维生素12 亮肤精华',head:'如滤镜般透亮焕采。',
+  {id:'serum',detail:'products-tailor-made-care.html#vitamin12',img:'products/vitamin12-serum',alt:'石头上、玻璃碟旁的 LALUCELL 维生素12 亮肤精华',step:'靶向护理',line:'Tailor-made Care',name:'维生素12 亮肤精华',head:'如滤镜般透亮焕采。',
    desc:'100,000 ppm 的 12 种维生素，搭配纯度 98% 的谷胱甘肽和烟酰胺，改善暗沉与色素沉着。属于针对色素、泛红、饱满度、紧致与毛孔的靶向精华系列。',
    stats:[['−23.3%','黄褐斑'],['+2.1%','肤色'],['+405%','保湿']],note:'2 周临床测试，数据由 LALUCELL 提供。',type:'精华',size:'50 mL'},
-  {id:'sun',detail:'sunscreen',img:'products/active-sunscreen',alt:'沙发上编织包里的 LALUCELL 活性防晒霜',step:'日常防护',line:'Biome Vegan Care',name:'活性防晒霜',head:'敏感肌的温柔防晒。',
+  {id:'sun',detail:'products-biome-vegan-care.html#sunscreen',img:'products/active-sunscreen',alt:'沙发上编织包里的 LALUCELL 活性防晒霜',step:'日常防护',line:'Biome Vegan Care',name:'活性防晒霜',head:'敏感肌的温柔防晒。',
    desc:'从儿童到孕妇，全家适用的低刺激物理防晒。非纳米氧化锌防护不泛白。纯素配方，不含动物来源成分，无动物实验。',
    stats:[['SPF50+','PA++++'],['0.00','刺激指数'],['非纳米','氧化锌']],note:'测试结果由 LALUCELL 提供。',type:'物理防晒霜',size:'50 mL'},
-  {id:'mask',detail:'gel-mask',img:'products/gel-mask',alt:'绿色碟子与叶片上的 LALUCELL 积雪草 1 小时凝胶面膜盒',step:'每周护理',line:'Mystic Light Care',name:'积雪草清爽 1 小时速效凝胶面膜',head:'一小时，精华全然吸收。',
+  {id:'mask',detail:'products-mystic-light-care.html#gel-mask',img:'products/gel-mask',alt:'绿色碟子与叶片上的 LALUCELL 积雪草 1 小时凝胶面膜盒',step:'每周护理',line:'Mystic Light Care',name:'积雪草清爽 1 小时速效凝胶面膜',head:'一小时，精华全然吸收。',
    desc:'Mesh Pocket® 积雪草水凝胶面膜，仅靠水凝胶本身即可贴合。采用 E.Beam 专利技术：不含粘合剂、交联剂和防腐剂。Monde Selection 获奖产品。',
    stats:[['+24.2%','水分'],['+11.2%','弹性'],['+15.4%','密度']],note:'临床测试，数据由 LALUCELL 提供。',type:'水凝胶面膜',size:'5 × 30 g'},
-  {id:'guasha',detail:'gua-sha',img:'products/gua-sha',alt:'一位女性在手臂上使用 VYSL 陶瓷刮痧板',step:'身体护理',line:'VYSL Beauty Device',name:'VYSL 多合一刮痧板',head:'从头到脚，全身焕活护理。',
+  {id:'guasha',detail:'products-vysl-beauty-device.html#gua-sha',img:'products/gua-sha',alt:'一位女性在手臂上使用 VYSL 陶瓷刮痧板',step:'身体护理',line:'VYSL Beauty Device',name:'VYSL 多合一刮痧板',head:'从头到脚，全身焕活护理。',
    desc:'由美容学博士设计，8 个护理区域、4 种握法。采用 1,250°C 烧制的 100% 天然白陶土，可温用或冷用。',
    stats:[['8','护理区域'],['4','握法'],['1,250°C','烧制陶土']],note:'产品规格。',type:'陶瓷刮痧板',size:'100 g'}
  ];
@@ -148,7 +148,7 @@
     <h3>${esc(s.head)}</h3><p>${esc(s.desc)}</p>
     <div class="stats">${s.stats.map(([v,l])=>`<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('')}</div>
     <div class="small">${esc(s.note)}</div>
-    <a class="arrow" href="products.html#${s.detail}" style="align-self:flex-start">查看完整详情 <span aria-hidden="true">↗</span></a>
+    <a class="arrow" href="${s.detail}" style="align-self:flex-start">查看完整详情 <span aria-hidden="true">↗</span></a>
     <div class="spec"><span>${esc(s.type)}</span><span>${esc(s.size)}</span></div>
    </div></article>`).join('');
  dots.innerHTML=slides.map((s,i)=>`<button type="button" aria-label="显示 ${esc(s.name)}"></button>`).join('');

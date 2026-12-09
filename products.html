@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Products · LALUCELL</title>
-<meta name="claude:search" content="The products page of the LALUCELL English brand site. It lists all 14 products across five lines, Plant Extract Care, Tailor-made Care, Biome Vegan Care, Mystic Light Care and VYSL Beauty Device, each with a photo, key ingredients, clinical data, how to use and who it is for. A sticky row of line links jumps between lines.">
+<meta name="claude:search" content="The products overview page of the LALUCELL English brand site. Five product-line cards, Plant Extract Care, Tailor-made Care, Biome Vegan Care, Mystic Light Care and VYSL Beauty Device, each with a photo and short description; selecting a line opens its own page listing that line&#x27;s products in detail.">
 <link rel="stylesheet" href="css/site.css">
 <style>
 .lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -30,6 +30,23 @@ html{scroll-padding-top:160px}
 .h4{font-size:12px;color:var(--mute);margin-top:6px}
 @media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
 @media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
 </style>
 </head>
 <body>
@@ -49,267 +66,47 @@ html{scroll-padding-top:160px}
    <p>Full clinical data and formulation detail for every product. Pricing and MOQ are available on request.</p>
   </div>
  </section>
- <nav class="lnav" aria-label="Product lines"><div class="wrap"><a href="#plant-extract-care">Plant Extract Care</a><a href="#tailor-made-care">Tailor-made Care</a><a href="#biome-vegan-care">Biome Vegan Care</a><a href="#mystic-light-care">Mystic Light Care</a><a href="#vysl-beauty-device">VYSL Beauty Device</a></div></nav>
- <section class="sec" id="plant-extract-care">
+ <section class="sec" style="padding-top:0">
   <div class="wrap">
-   <div class="lhead"><div><div class="lbl">Line 1 of 5 · 2 products</div><h2 style="margin-bottom:0">Plant Extract Care</h2></div><p>Foundational barrier-care formulas built on plant-derived actives and fermentation ingredients.</p></div>
-   <div class="plist">
-   <article class="pd" id="toner">
-    <div class="vis"><img src="img/products/first-essence-toner.webp" alt="LALUCELL First Essence Toner" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Plant Extract Care</span><span class="size">150 mL</span></div>
-     <h3>First Essence Toner</h3>
-     <p class="q">“The first-step barrier-coating essence toner for damaged skin”</p>
-     <p>Used as the very first step after cleansing, this toner coats and protects a damaged skin barrier and helps the next steps absorb. It contains a high concentration of Galactomyces ferment filtrate and 5% niacinamide, the regulatory maximum.</p>
-     <div class="tags"><span>Coats and protects the barrier</span><span>Soothes redness</span><span>Reduces water loss</span><span>Improves tone</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Galactomyces 350,000 ppm</b> — <span>texture refinement, hydration</span></li><li><b>Niacinamide 5%</b> — <span>brightening, tone (regulatory maximum)</span></li><li><b>Witch hazel</b> — <span>soothing</span></li><li><b>Hyaluronic acid</b> — <span>hydration</span></li></ul>
-     <div class="h4">Clinical data, 2 weeks</div>
-     <div class="stats"><div class="stat"><b>−37.0%</b><span>Redness</span></div><div class="stat"><b>−51.2%</b><span>Water loss (TEWL)</span></div><div class="stat"><b>+15.7%</b><span>Thickness</span></div><div class="stat"><b>+39.9%</b><span>Density</span></div></div>
-     <div class="meta"><div><b>How to use</b>Step 1, after cleansing</div><div><b>Made for</b>Damaged barrier, sensitive or dry skin</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cream">
-    <div class="vis"><img src="img/products/intensive-facial-cream.webp" alt="LALUCELL Intensive Facial Cream" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Plant Extract Care</span><span class="size">60 mL</span></div>
-     <h3>Intensive Facial Cream</h3>
-     <p class="q">“A balanced-aging cream formulated with 68% TRX Advance™”</p>
-     <p>A finishing cream with 68% TRX Advance™, LALUCELL’s patented complex. It is built around three effects, collagen synthesis, melanin suppression and barrier reinforcement, to address aging signs from hormonal change such as pregnancy and menopause.</p>
-     <div class="tags"><span>Wrinkle improvement</span><span>Elasticity</span><span>Moisture density</span><span>Pigmentation</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>TRX Advance™</b> — <span>dandelion, barley and grape-leaf complex</span></li><li><b>Panthenol</b> — <span>soothing</span></li><li><b>Adenosine</b> — <span>anti-wrinkle functional ingredient</span></li><li><b>Tocopherol</b> — <span>antioxidant</span></li></ul>
-     <div class="h4">Clinical data, 4 weeks (11 items)</div>
-     <div class="stats"><div class="stat"><b>−7 yrs</b><span>Skin age</span></div><div class="stat"><b>−40.3%</b><span>Wrinkles</span></div><div class="stat"><b>+17.0%</b><span>Elasticity</span></div><div class="stat"><b>+77.9%</b><span>Hydration</span></div><div class="stat"><b>−12.6%</b><span>Pigmentation</span></div></div>
-     <div class="meta"><div><b>How to use</b>Final step, morning and night</div><div><b>Made for</b>30s to 50s, hormonal transitions</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
+   <div class="lgrid">
+    <a class="lcard" href="products-plant-extract-care.html">
+     <div class="ph"><img src="img/lines/plant-extract-care.webp" alt="LALUCELL Plant Extract Care products" loading="lazy"></div>
+     <span class="no">Line 1 of 5 · 2 products</span>
+     <h3>Plant Extract Care</h3>
+     <p>Foundational barrier-care formulas built on plant-derived actives and fermentation ingredients.</p>
+     <span class="go">View products <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-tailor-made-care.html">
+     <div class="ph"><img src="img/lines/tailor-made-care.webp" alt="LALUCELL Tailor-made Care products" loading="lazy"></div>
+     <span class="no">Line 2 of 5 · 5 products</span>
+     <h3>Tailor-made Care</h3>
+     <p>Targeted serums for pigmentation, redness, volume, firmness and pores.</p>
+     <span class="go">View products <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-biome-vegan-care.html">
+     <div class="ph"><img src="img/lines/biome-vegan-care.webp" alt="LALUCELL Biome Vegan Care products" loading="lazy"></div>
+     <span class="no">Line 3 of 5 · 2 products</span>
+     <h3>Biome Vegan Care</h3>
+     <p>Clean-beauty essentials: vegan formulas with no animal-derived ingredients and no animal testing.</p>
+     <span class="go">View products <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-mystic-light-care.html">
+     <div class="ph"><img src="img/lines/mystic-light-care.webp" alt="LALUCELL Mystic Light Care products" loading="lazy"></div>
+     <span class="no">Line 4 of 5 · 4 products</span>
+     <h3>Mystic Light Care</h3>
+     <p>Advanced hydrogel formats: mask, body and chest patches for stretch-mark and firmness care.</p>
+     <span class="go">View products <span aria-hidden="true">↗</span></span>
+    </a>
+    <a class="lcard" href="products-vysl-beauty-device.html">
+     <div class="ph"><img src="img/lines/vysl-beauty-device.webp" alt="LALUCELL VYSL Beauty Device products" loading="lazy"></div>
+     <span class="no">Line 5 of 5 · 1 product</span>
+     <h3>VYSL Beauty Device</h3>
+     <p>Tool-based skincare, engineered with cosmetology expertise.</p>
+     <span class="go">View products <span aria-hidden="true">↗</span></span>
+    </a>
    </div>
   </div>
  </section>
- <section class="sec alt" id="tailor-made-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">Line 2 of 5 · 5 products</div><h2 style="margin-bottom:0">Tailor-made Care</h2></div><p>Targeted serums for pigmentation, redness, volume, firmness and pores.</p></div>
-   <div class="plist">
-   <article class="pd" id="vitamin12">
-    <div class="vis"><img src="img/products/vitamin12-serum.webp" alt="LALUCELL Vitamin12 Brightening Serum" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>Vitamin12 Brightening Serum</h3>
-     <p class="q">“A vitamin serum that brightens skin like a photo filter”</p>
-     <p>12 vitamins at a high 100,000 ppm, boosted with 98%-purity glutathione, to work intensively on dullness and pigmentation.</p>
-     <div class="tags"><span>Melasma and pigmentation</span><span>Tone improvement</span><span>Immediate hydration</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>12 vitamins 100,000 ppm</b> — <span>antioxidant, tone</span></li><li><b>Niacinamide 50,000 ppm</b> — <span>brightening</span></li><li><b>Glutathione, 98% purity</b> — <span>antioxidant, tone</span></li></ul>
-     <div class="h4">Clinical data, 2 weeks</div>
-     <div class="stats"><div class="stat"><b>−23.3%</b><span>Melasma</span></div><div class="stat"><b>+2.1%</b><span>Tone</span></div><div class="stat"><b>+405%</b><span>Hydration</span></div></div>
-     <div class="meta"><div><b>How to use</b>After toner, morning and night</div><div><b>Made for</b>Dullness, pigmentation, uneven tone</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cica">
-    <div class="vis"><img src="img/products/cica-serum.webp" alt="LALUCELL Cica Rebuilding Serum" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>Cica Rebuilding Serum</h3>
-     <p class="q">“An SOS serum for redness, troubled skin and blemish marks”</p>
-     <p>A soothing serum with six kinds of cica (Centella asiatica) at a high 187,000 ppm, for redness and marks on troubled, sensitive skin.</p>
-     <div class="tags"><span>Soothes redness</span><span>Troubled-skin care</span><span>Fades blemish marks</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Cica ×6, 187,000 ppm</b> — <span>soothing</span></li><li><b>Plant mucin</b> — <span>moisture-barrier film</span></li><li><b>Niacinamide</b> — <span>tone improvement</span></li></ul>
-     <div class="h4">Clinical data, 2 weeks</div>
-     <div class="stats"><div class="stat"><b>−13.2%</b><span>Redness, average</span></div><div class="stat"><b>−32.6%</b><span>Redness, best result</span></div></div>
-     <div class="meta"><div><b>How to use</b>After toner, on spots or the whole face</div><div><b>Made for</b>Troubled, red, sensitive skin</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="hyaluronic">
-    <div class="vis"><img src="img/products/hyaluronic-serum.webp" alt="LALUCELL Hyaluronic Acid Boosting Serum" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>Hyaluronic Acid Boosting Serum</h3>
-     <p class="q">“A plumping serum that fills skin with dewy radiance from within”</p>
-     <p>Layers eight types of hyaluronic acid, from ultra-low to ultra-high molecular weight, for immediate volume and radiance.</p>
-     <div class="tags"><span>Immediate volume</span><span>Radiance</span><span>Moisture density</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Hyaluronic acid ×8</b> — <span>ultra-low to ultra-high molecular weight, multi-layer hydration</span></li><li><b>Beta-glucan</b> — <span>moisture-barrier film</span></li></ul>
-     <div class="h4">Clinical data, 2 weeks</div>
-     <div class="stats"><div class="stat"><b>+108%</b><span>Moisture density</span></div><div class="stat"><b>+48.2%</b><span>Instant volume</span></div><div class="stat"><b>+39.5%</b><span>Radiance</span></div></div>
-     <div class="meta"><div><b>How to use</b>After toner; layer once dry</div><div><b>Made for</b>Dryness, low elasticity, volume loss</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="egf">
-    <div class="vis"><img src="img/products/egf-serum.webp" alt="LALUCELL EGF Revitalizing Serum" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>EGF Revitalizing Serum</h3>
-     <p class="q">“An anti-aging serum that also delivers lifting”</p>
-     <p>Combines EGF, peptides and grape-derived exosomes to work on anti-aging and lifting at once.</p>
-     <div class="tags"><span>Wrinkle improvement</span><span>Lifting</span><span>Elasticity</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>EGF and peptides</b> — <span>regeneration, elasticity</span></li><li><b>Grape-derived exosomes</b> — <span>anti-aging</span></li></ul>
-     <div class="h4">Clinical data, 4 weeks (11 items)</div>
-     <div class="stats"><div class="stat"><b>−8 yrs</b><span>Skin age</span></div><div class="stat"><b>−36.3%</b><span>Wrinkles</span></div><div class="stat"><b>+15.2%</b><span>Elasticity</span></div><div class="stat"><b>+3.1%</b><span>Lifting</span></div><div class="stat"><b>+66.7%</b><span>Hydration</span></div></div>
-     <div class="meta"><div><b>How to use</b>After toner, morning and night</div><div><b>Made for</b>Late 30s and up, anti-aging and lifting</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="collagen">
-    <div class="vis"><img src="img/products/collagen-serum.webp" alt="LALUCELL Collagen Firming Serum" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Tailor-made Care</span><span class="size">50 mL</span></div>
-     <h3>Collagen Firming Serum</h3>
-     <p class="q">“A collagen serum that also refines pores”</p>
-     <p>Combines a 500-dalton low-molecular collagen complex with PDRN sodium DNA to care for pores, elasticity and radiance together.</p>
-     <div class="tags"><span>Pore reduction</span><span>Elasticity</span><span>Radiance</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Collagen complex, 500 Da, 50,000 ppm</b> — <span>elasticity</span></li><li><b>PDRN sodium DNA</b> — <span>regeneration</span></li></ul>
-     <div class="h4">Clinical data, 4 weeks</div>
-     <div class="stats"><div class="stat"><b>−30.7%</b><span>Pore count</span></div><div class="stat"><b>−43.4%</b><span>Pore area</span></div><div class="stat"><b>−44.8%</b><span>Pore volume</span></div><div class="stat"><b>+42.1%</b><span>Radiance</span></div></div>
-     <div class="meta"><div><b>How to use</b>After toner; dab onto pores</div><div><b>Made for</b>Enlarged pores, low elasticity</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec" id="biome-vegan-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">Line 3 of 5 · 2 products</div><h2 style="margin-bottom:0">Biome Vegan Care</h2></div><p>Clean-beauty essentials: vegan formulas with no animal-derived ingredients and no animal testing.</p></div>
-   <div class="plist">
-   <article class="pd" id="sunscreen">
-    <div class="vis"><img src="img/products/active-sunscreen.webp" alt="LALUCELL Active Sunscreen" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Biome Vegan Care</span><span class="size">50 mL</span></div>
-     <h3>Active Sunscreen</h3>
-     <p class="q">“Gentle sun care for sensitive, delicate skin”</p>
-     <p>A low-irritation mineral sunscreen for the whole family, from children to pregnant women. Non-nano zinc oxide protects from UV without a white cast.</p>
-     <div class="tags"><span>SPF50+ PA++++</span><span>No white cast</span><span>Mineral, non-nano</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Galactomyces filtrate</b> — <span>hydration</span></li><li><b>Tarax II® (patented)</b> — <span>skin protection</span></li><li><b>Zinc oxide</b> — <span>mineral UV filter</span></li></ul>
-     <div class="h4">Test results</div>
-     <div class="stats"><div class="stat"><b>0.00</b><span>Irritation score</span></div><div class="stat"><b>Tested</b><span>Non-nano</span></div><div class="stat"><b>None</b><span>Hazardous substances</span></div></div>
-     <div class="meta"><div><b>How to use</b>Last step, 30 minutes before sun; reapply every 2–3 hours</div><div><b>Made for</b>The whole family, including pregnancy and sensitive skin</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="cleansing-bar">
-    <div class="vis"><img src="img/products/cleansing-bar.webp" alt="LALUCELL Pure Cleansing Bar" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Biome Vegan Care</span><span class="size">100 g</span></div>
-     <h3>Pure Cleansing Bar</h3>
-     <p class="q">“The optimal cleanser for tired, irritated skin”</p>
-     <p>A rich-lather cleansing bar based on Galactomyces ferment filtrate, made without animal-derived ingredients or animal testing.</p>
-     <div class="tags"><span>Low irritation</span><span>Rich lather</span><span>No tightness after washing</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Galactomyces filtrate</b> — <span>hydration</span></li><li><b>Centella, green tea, Houttuynia cordata</b> — <span>soothing</span></li></ul>
-     <div class="h4">Certification</div>
-     <div class="stats"><div class="stat"><b>Vegan</b><span>No animal-derived ingredients</span></div><div class="stat"><b>Cruelty-free</b><span>No animal testing</span></div></div>
-     <div class="meta"><div><b>How to use</b>Lather, massage, rinse with lukewarm water</div><div><b>Made for</b>Clean-beauty shoppers, sensitive skin</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec alt" id="mystic-light-care">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">Line 4 of 5 · 4 products</div><h2 style="margin-bottom:0">Mystic Light Care</h2></div><p>Advanced hydrogel formats: mask, body and chest patches for stretch-mark and firmness care.</p></div>
-   <div class="plist">
-   <article class="pd" id="gel-mask">
-    <div class="vis"><img src="img/products/gel-mask.webp" alt="LALUCELL Cica Refreshing 1-Hour Quick Gel Mask" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">5 × 30 g</span></div>
-     <h3>Cica Refreshing 1-Hour Quick Gel Mask</h3>
-     <p class="q">“Active ingredients fully absorbed in just one hour”</p>
-     <p>A Mesh Pocket® cica hydrogel mask that holds on by the hydrogel alone, with no harmful cross-linking agents. Made with E.Beam technology for strong hydration and soothing in a short time.</p>
-     <div class="tags"><span>One-hour absorption</span><span>Zero harmful ingredients</span><span>Monde Selection winner</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>Cica hydrogel</b> — <span>soothing, hydration</span></li><li><b>E.Beam process</b> — <span>adhesive-free, cross-linker-free, preservative-free</span></li></ul>
-     <div class="h4">Clinical data and award</div>
-     <div class="stats"><div class="stat"><b>+24.2%</b><span>Moisture</span></div><div class="stat"><b>+11.2%</b><span>Elasticity</span></div><div class="stat"><b>+15.4%</b><span>Density</span></div></div>
-     <div class="meta"><div><b>How to use</b>After cleansing, leave on for 1 hour, then pat in the essence</div><div><b>Made for</b>Fast, strong hydration and soothing</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="body-cream">
-    <div class="vis"><img src="img/products/body-cream.webp" alt="LALUCELL Mark Control Body Cream" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">200 mL</span></div>
-     <h3>Mark Control Body Cream</h3>
-     <p class="q">“A smooth, glossy silhouette: firming cream for pregnancy and postpartum”</p>
-     <p>A body cream based on the patented stretch-mark ingredient TARAX III® and shea butter, made to be non-sticky while easing the look of stretch marks.</p>
-     <div class="tags"><span>Itch relief</span><span>Zero stickiness</span><span>Patented TARAX III®</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>TARAX III® (patent 10-2534261)</b> — <span>stretch-mark prevention and improvement</span></li><li><b>Shea butter</b> — <span>hydration, softness</span></li></ul>
-     <div class="h4">Clinical data</div>
-     <div class="stats"><div class="stat"><b>−63%</b><span>Itching</span></div><div class="stat"><b>+2.4%</b><span>Tone</span></div><div class="stat"><b>+32%</b><span>Moisture</span></div><div class="stat"><b>+13%</b><span>Density</span></div></div>
-     <div class="meta"><div><b>How to use</b>After a shower, massage in twice a day</div><div><b>Made for</b>Pregnancy, postpartum, weight change</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="body-patch">
-    <div class="vis"><img src="img/products/body-patch.webp" alt="LALUCELL Mark Control Body Patch" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">5 per box</span></div>
-     <h3>Mark Control Body Patch</h3>
-     <p class="q">“Just apply: an adhesive-free stretch-mark patch”</p>
-     <p>An adhesive-free hydrogel patch made with E.Beam technology, for targeted care on areas prone to stretch marks.</p>
-     <div class="tags"><span>Adhesive-free</span><span>Targeted spot care</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>E.Beam hydrogel</b> — <span>adhesive-free, cross-linker-free, preservative-free</span></li></ul>
-     <div class="h4">Clinical data</div>
-     <div class="stats"><div class="stat"><b>−53%</b><span>Itching</span></div><div class="stat"><b>+2.6%</b><span>Tone</span></div><div class="stat"><b>+33%</b><span>Moisture</span></div><div class="stat"><b>+9.4%</b><span>Elasticity</span></div><div class="stat"><b>+14%</b><span>Density</span></div></div>
-     <div class="meta"><div><b>How to use</b>Apply, then remove after the recommended time</div><div><b>Made for</b>Targeted spot care</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   <article class="pd" id="chest-patch">
-    <div class="vis"><img src="img/products/chest-patch.webp" alt="LALUCELL Mark Control Chest Patch" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>Mystic Light Care</span><span class="size">10 per box</span></div>
-     <h3>Mark Control Chest Patch</h3>
-     <p class="q">“A cooling patch for breast-firmness care while breastfeeding”</p>
-     <p>A cooling E.Beam hydrogel patch made for breast-firmness care during breastfeeding.</p>
-     <div class="tags"><span>Cooling feel</span><span>Breastfeeding-safe</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>E.Beam cooling hydrogel</b></li></ul>
-     <div class="h4">Clinical data</div>
-     <div class="stats"><div class="stat"><b>−53%</b><span>Itching</span></div><div class="stat"><b>+33%</b><span>Moisture</span></div><div class="stat"><b>+9.4%</b><span>Elasticity</span></div><div class="stat"><b>+14%</b><span>Density</span></div></div>
-     <div class="meta"><div><b>How to use</b>Apply to the breast area, then remove after the recommended time</div><div><b>Made for</b>Breastfeeding women</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="sec" id="vysl-beauty-device">
-  <div class="wrap">
-   <div class="lhead"><div><div class="lbl">Line 5 of 5 · 1 product</div><h2 style="margin-bottom:0">VYSL Beauty Device</h2></div><p>Tool-based skincare, engineered with cosmetology expertise.</p></div>
-   <div class="plist">
-   <article class="pd" id="gua-sha">
-    <div class="vis"><img src="img/products/gua-sha.webp" alt="LALUCELL VYSL All-in-One Gua Sha" loading="lazy"></div>
-    <div class="info">
-     <div class="top"><span>VYSL Beauty Device</span><span class="size">1 piece, 100 g</span></div>
-     <h3>VYSL All-in-One Gua Sha</h3>
-     <p class="q">“Designed by an aesthetics PhD, with no side effects”</p>
-     <p>An all-in-one gua sha with eight targeted zones for full-body care, head to toe. Made of 100% natural tempered white clay (ceramic), fired at 1,250°C, for long-lasting use.</p>
-     <div class="tags"><span>8-zone full-body care</span><span>Use warm or cold</span><span>Lightweight 100 g</span></div>
-     <div class="h4">Key ingredients</div>
-     <ul class="ing"><li><b>100% natural tempered white clay</b> — <span>fired at 1,250°C</span></li><li><b>Pressure-distributing shape</b> — <span>low irritation</span></li><li><b>Four grip methods</b></li></ul>
-     <div class="h4">Design</div>
-     <div class="stats"><div class="stat"><b>8</b><span>Pressure-point zones</span></div><div class="stat"><b>4</b><span>Grip methods</span></div></div>
-     <div class="meta"><div><b>How to use</b>Warm for 30 seconds in a microwave or chill for 30 minutes in a freezer before use</div><div><b>Made for</b>Self-massage, lymphatic care, gifting</div></div>
-     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Contact for pricing &amp; MOQ <span aria-hidden="true">↗</span></a>
-    </div>
-   </article>
-   </div>
-  </div>
- </section>
- <section class="wrap" style="padding-bottom:40px"><p class="small">Clinical and test figures are as reported by LALUCELL. Consumer pricing is not shown on this site.</p></section>
  <section class="finale" id="partner">
   <div class="wrap">
    <div class="lbl">Become our partner</div>
@@ -331,6 +128,6 @@ html{scroll-padding-top:160px}
   <div class="copy">© 2026 Biocos Inc. All rights reserved.</div>
  </div>
 </footer>
-
+<script>{const m={"toner": "products-plant-extract-care.html", "cream": "products-plant-extract-care.html", "vitamin12": "products-tailor-made-care.html", "cica": "products-tailor-made-care.html", "hyaluronic": "products-tailor-made-care.html", "egf": "products-tailor-made-care.html", "collagen": "products-tailor-made-care.html", "sunscreen": "products-biome-vegan-care.html", "cleansing-bar": "products-biome-vegan-care.html", "gel-mask": "products-mystic-light-care.html", "body-cream": "products-mystic-light-care.html", "body-patch": "products-mystic-light-care.html", "chest-patch": "products-mystic-light-care.html", "gua-sha": "products-vysl-beauty-device.html"};const h=location.hash.slice(1);if(m[h])location.replace(m[h]+"#"+h)}</script>
 </body>
 </html>

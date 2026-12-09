@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailor-made Care · LALUCELL</title>
+<meta name="claude:search" content="A product line page of the LALUCELL English brand site. It shows the line photo and description, then every product in the line with its photo, key ingredients, clinical data, how to use and who it is for, with a row of links to switch between the five lines.">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.lnav{position:sticky;top:84px;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lnav .wrap{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-block:12px}
+.lnav a{flex:none;text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--card);min-height:44px;display:inline-flex;align-items:center}
+.lnav a:hover{border-color:var(--green);color:var(--green)}
+html{scroll-padding-top:160px}
+.lhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.lhead p{margin:0;color:var(--mute);max-width:56ch}
+.plist{display:grid;gap:24px}
+.pd{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.pd .vis{margin:20px;min-height:0;aspect-ratio:4/5;align-self:start}
+.pd .info{gap:14px}
+.pd h3{font-size:clamp(26px,2.8vw,34px);letter-spacing:-.035em}
+.pd .q{font-size:17px;color:var(--ink);margin:0}
+.size{font-size:13px;color:var(--mute);white-space:nowrap}
+.ing{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.ing li{font-size:15px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.ing li b{font-weight:600}
+.ing li span{color:var(--mute)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;font-size:14px}
+.meta b{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.h4{font-size:12px;color:var(--mute);margin-top:6px}
+@media(max-width:900px){.pd{grid-template-columns:minmax(0,1fr)}.pd .vis{aspect-ratio:1}}
+@media(max-width:600px){.lnav{top:96px}html{scroll-padding-top:170px}.meta{grid-template-columns:minmax(0,1fr)}}
+
+.lgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lcard{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit}
+.lcard .ph{border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:4/5}
+.lcard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.lcard:hover img{transform:scale(1.04)}
+.lcard .no{font-size:12px;color:var(--mute)}
+.lcard h3{font-size:19px;letter-spacing:-.02em;margin:0}
+.lcard p{font-size:14px;color:var(--mute);margin:0}
+.lcard .go{font-size:14px;color:var(--green);margin-top:auto}
+.lhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.lhero .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-height:520px}
+.lhero img{width:100%;height:100%;object-fit:cover}
+.lnav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+@media(prefers-reduced-motion:reduce){.lcard img{transition:none}}
+@media(max-width:1000px){.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lhero{grid-template-columns:minmax(0,1fr)}.lhero .ph{max-height:none;aspect-ratio:1}}
+</style>
+</head>
+<body>
+
+<header>
+ <a class="logo" href="index.html" aria-label="LALUCELL — главная"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></a>
+ <nav aria-label="Главное меню">
+  <a href="about.html">О компании</a><a href="index.html#brand">Бренд</a><a href="technology.html">Технологии</a><a href="products.html" aria-current="page">Продукция</a><a href="certifications.html">Сертификаты</a><a href="index.html#partner">Контакты</a>
+ </nav>
+ <span class="lang" role="group" aria-label="Язык"><a href="../products-tailor-made-care.html" lang="en" hreflang="en">EN</a> · <a href="../ko/products-tailor-made-care.html" lang="ko" hreflang="ko">KO</a> · <a href="../zh/products-tailor-made-care.html" lang="zh" hreflang="zh">中文</a> · <b aria-current="true">RU</b></span>
+</header>
+
+<main>
+ <section class="phead">
+  <div class="wrap lhero">
+   <div class="ph"><img src="../img/lines/tailor-made-care.webp" alt="Средства LALUCELL Tailor-made Care" width="591" height="734"></div>
+   <div>
+    <div class="lbl"><a href="products.html" style="color:inherit">Продукция</a> / Линия 2 из 5 · 5 средств</div>
+    <h1>Tailor-made Care</h1>
+    <p>Сыворотки точечного действия: пигментация, покраснения, объём, упругость и поры.</p>
+   </div>
+  </div>
+ </section>
+ <nav class="lnav" aria-label="Линии продукции"><div class="wrap"><a href="products-plant-extract-care.html">Plant Extract Care</a><a href="products-tailor-made-care.html" aria-current="page">Tailor-made Care</a><a href="products-biome-vegan-care.html">Biome Vegan Care</a><a href="products-mystic-light-care.html">Mystic Light Care</a><a href="products-vysl-beauty-device.html">VYSL Beauty Device</a></div></nav>
+ <section class="sec">
+  <div class="wrap">
+   <div class="plist">
+   <article class="pd" id="vitamin12">
+    <div class="vis"><img src="../img/products/vitamin12-serum.webp" alt="LALUCELL Vitamin12 Brightening Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 мл</span></div>
+     <h3>Осветляющая сыворотка Vitamin12</h3>
+     <p class="q">«Витаминная сыворотка для сияния кожи, как с фильтром»</p>
+     <p>12 витаминов в высокой концентрации 100 000 ppm, усиленные глутатионом чистотой 98%, интенсивно работают с тусклостью и пигментацией.</p>
+     <div class="tags"><span>Мелазма и пигментация</span><span>Выравнивание тона</span><span>Мгновенное увлажнение</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>12 витаминов 100 000 ppm</b> — <span>антиоксидант, тон</span></li><li><b>Ниацинамид 50 000 ppm</b> — <span>осветление</span></li><li><b>Глутатион чистотой 98%</b> — <span>антиоксидант, тон</span></li></ul>
+     <div class="h4">Клинические данные, 2 недели</div>
+     <div class="stats"><div class="stat"><b>−23.3%</b><span>Мелазма</span></div><div class="stat"><b>+2.1%</b><span>Тон</span></div><div class="stat"><b>+405%</b><span>Увлажнение</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>После тонера, утром и вечером</div><div><b>Для кого</b>Тусклость, пигментация, неровный тон</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="cica">
+    <div class="vis"><img src="../img/products/cica-serum.webp" alt="LALUCELL Cica Rebuilding Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 мл</span></div>
+     <h3>Восстанавливающая сыворотка с центеллой</h3>
+     <p class="q">«SOS-сыворотка от покраснений, высыпаний и следов постакне»</p>
+     <p>Успокаивающая сыворотка с шестью видами центеллы азиатской в высокой концентрации 187 000 ppm — против покраснений и следов на проблемной чувствительной коже.</p>
+     <div class="tags"><span>Успокаивает покраснения</span><span>Уход за проблемной кожей</span><span>Осветляет следы постакне</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>Центелла ×6, 187 000 ppm</b> — <span>успокоение</span></li><li><b>Растительный муцин</b> — <span>влагоудерживающая плёнка</span></li><li><b>Ниацинамид</b> — <span>выравнивание тона</span></li></ul>
+     <div class="h4">Клинические данные, 2 недели</div>
+     <div class="stats"><div class="stat"><b>−13.2%</b><span>Покраснения, в среднем</span></div><div class="stat"><b>−32.6%</b><span>Покраснения, лучший результат</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>После тонера, точечно или на всё лицо</div><div><b>Для кого</b>Проблемная, склонная к покраснениям, чувствительная кожа</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="hyaluronic">
+    <div class="vis"><img src="../img/products/hyaluronic-serum.webp" alt="LALUCELL Hyaluronic Acid Boosting Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 мл</span></div>
+     <h3>Сыворотка-бустер с гиалуроновой кислотой</h3>
+     <p class="q">«Сыворотка для объёма, наполняющая кожу влажным сиянием изнутри»</p>
+     <p>Восемь видов гиалуроновой кислоты — от сверхнизко- до сверхвысокомолекулярной — слой за слоем дарят мгновенный объём и сияние.</p>
+     <div class="tags"><span>Мгновенный объём</span><span>Сияние</span><span>Плотность увлажнения</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>Гиалуроновая кислота ×8</b> — <span>от сверхнизко- до сверхвысокомолекулярной, многослойное увлажнение</span></li><li><b>Бета-глюкан</b> — <span>влагоудерживающая плёнка</span></li></ul>
+     <div class="h4">Клинические данные, 2 недели</div>
+     <div class="stats"><div class="stat"><b>+108%</b><span>Плотность увлажнения</span></div><div class="stat"><b>+48.2%</b><span>Мгновенный объём</span></div><div class="stat"><b>+39.5%</b><span>Сияние</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>После тонера, нанесите второй слой после впитывания</div><div><b>Для кого</b>Сухость, сниженная упругость, потеря объёма</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="egf">
+    <div class="vis"><img src="../img/products/egf-serum.webp" alt="LALUCELL EGF Revitalizing Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 мл</span></div>
+     <h3>Восстанавливающая сыворотка с EGF</h3>
+     <p class="q">«Антивозрастная сыворотка с лифтинг-эффектом»</p>
+     <p>EGF, пептиды и экзосомы винограда одновременно работают против старения и для лифтинга.</p>
+     <div class="tags"><span>Разглаживание морщин</span><span>Лифтинг</span><span>Эластичность</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>EGF и пептиды</b> — <span>регенерация, эластичность</span></li><li><b>Экзосомы винограда</b> — <span>антивозрастной уход</span></li></ul>
+     <div class="h4">Клинические данные, 4 недели (11 показателей)</div>
+     <div class="stats"><div class="stat"><b>−8 лет</b><span>Возраст кожи</span></div><div class="stat"><b>−36.3%</b><span>Морщины</span></div><div class="stat"><b>+15.2%</b><span>Эластичность</span></div><div class="stat"><b>+3.1%</b><span>Лифтинг</span></div><div class="stat"><b>+66.7%</b><span>Увлажнение</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>После тонера, утром и вечером</div><div><b>Для кого</b>От 35 лет и старше, антивозрастной уход и лифтинг</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   <article class="pd" id="collagen">
+    <div class="vis"><img src="../img/products/collagen-serum.webp" alt="LALUCELL Collagen Firming Serum" loading="lazy"></div>
+    <div class="info">
+     <div class="top"><span>Tailor-made Care</span><span class="size">50 мл</span></div>
+     <h3>Укрепляющая сыворотка с коллагеном</h3>
+     <p class="q">«Коллагеновая сыворотка, которая сужает поры»</p>
+     <p>Низкомолекулярный коллагеновый комплекс 500 Да и PDRN (натриевая соль ДНК) заботятся о порах, упругости и сиянии одновременно.</p>
+     <div class="tags"><span>Сужение пор</span><span>Эластичность</span><span>Сияние</span></div>
+     <div class="h4">Ключевые ингредиенты</div>
+     <ul class="ing"><li><b>Коллагеновый комплекс, 500 Да, 50 000 ppm</b> — <span>эластичность</span></li><li><b>PDRN, натриевая соль ДНК</b> — <span>регенерация</span></li></ul>
+     <div class="h4">Клинические данные, 4 недели</div>
+     <div class="stats"><div class="stat"><b>−30.7%</b><span>Количество пор</span></div><div class="stat"><b>−43.4%</b><span>Площадь пор</span></div><div class="stat"><b>−44.8%</b><span>Объём пор</span></div><div class="stat"><b>+42.1%</b><span>Сияние</span></div></div>
+     <div class="meta"><div><b>Способ применения</b>После тонера, вбейте в зону пор</div><div><b>Для кого</b>Расширенные поры, сниженная упругость</div></div>
+     <a class="arrow" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html" style="align-self:flex-start">Цены и MOQ по запросу <span aria-hidden="true">↗</span></a>
+    </div>
+   </article>
+   </div>
+   <p class="small" style="margin-top:32px">Клинические и лабораторные данные предоставлены LALUCELL. Розничные цены на сайте не указаны.</p>
+  </div>
+ </section>
+ <section class="finale" id="partner">
+  <div class="wrap">
+   <div class="lbl">Станьте нашим партнёром</div>
+   <h2>Баланс на каждом этапе. Красота без пауз.</h2>
+   <p>Мы открыты к сотрудничеству в сфере импорта, дистрибуции и OEM/ODM. Цены и MOQ для всех 14 средств в 5 линиях — по запросу.</p>
+   <a class="btn" href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Отправить запрос</a>
+   <a class="btn ghost" href="products.html">Вся продукция</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fcols">
+   <div><span class="logo"><img src="../img/logo.png" alt="LALUCELL" width="140" height="22"></span><p class="small">Уход за кожей для сбалансированного старения от Biocos Inc.<br>Республика Корея, провинция Кёнгидо, г. Ханам, Мисаганбёнханган-ро, 135, C-756</p></div>
+   <div class="fl"><h4>Разделы</h4><a href="about.html">О компании</a><a href="technology.html">Технологии</a><a href="products.html">Продукция</a><a href="certifications.html">Сертификаты</a></div>
+   <div class="fl"><h4>Контакты</h4><a href="https://www.lalucell.net/Buyer%20Inquiry%20Wireframe.dc.html">Запрос для байеров</a><a href="mailto:lalucell@biocosinc.com">lalucell@biocosinc.com</a><a href="tel:+823180280480">+82-31-8028-0480</a></div>
+  </div>
+  <div class="copy">© 2026 Biocos Inc. Все права защищены.</div>
+ </div>
+</footer>
+
+</body>
+</html>
